@@ -1,0 +1,82 @@
+/* Carousel Container */
+.carousel-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Title Styling */
+.carousel-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #6f42c1;
+  margin-bottom: 20px;
+}
+
+/* Slide Item Styling */
+.carousel-card {
+  border-radius: 8px;
+  padding: 10px;
+  margin: 0 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carousel-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Slick Dots */
+.slick-dots {
+  margin-top: 15px;
+}
+
+.slick-dots li button:before {
+  font-size: 12px;
+  color: #6f42c1;
+}
+
+/* Custom Arrows */
+.custom-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  background-color: #6f42c1; /* Arrow background color */
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.custom-arrow:hover {
+  background-color: #845ef7; /* Hover background color */
+  transform: scale(1.1); /* Slight enlargement on hover */
+}
+
+/* Positioning for Previous Arrow */
+.custom-prev {
+  left: 0px; /* Adjust as needed for spacing */
+}
+
+/* Positioning for Next Arrow */
+.custom-next {
+  right: 0px; /* Adjust as needed for spacing */
+}
+
+/* Remove Default Arrow Style */
+.slick-arrow::before {
+  display: none;
+}

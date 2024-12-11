@@ -1,0 +1,46 @@
+const express = require('express');
+const cors = require('cors')
+const {getAccessTokenFromCognifit} = require('./getAccessToken');
+const {getGamesScoresOnly, getAllScoresAndSkills} = require('./getScores');
+const app = express();
+app.use(express.json());
+const port = 4400;
+
+
+// Apply CORS middleware before other middleware and routes
+app.use(cors());
+app.get('/', (req, res) => {
+    res.status(200).json('Hello World');
+    // registerUser();
+});
+
+app.get('/api/auth/scores-games', async (req, res) => {
+  try {
+    const scores = await getGamesScoresOnly();
+    
+    return res.status(200).json({ scores });
+  }
+  catch (err) {
+     return res.status(401).json('Some error occurred while fetching results')
+    }
+})
+app.get('/api/auth/all-scores', async (req, res) => {
+  try {
+    const allHistoricalScores = await getAllScoresAndSkills();
+    return res.status(200).json({ allHistoricalScores });
+  } catch (err) {
+     return res.status(401).json('Some error occurred while fetching results')
+    }
+})
+app.get('/api/auth/authenticate',async(req,res)=>{
+  let token = await getAccessTokenFromCognifit();
+  if(token){
+  return res.status(200).json({token:token});
+  } else {
+    return res.status(403);
+  }
+})
+
+app.listen(port, () => {
+    console.log(`Server is running on port ${port}`);
+})

@@ -1,0 +1,1591 @@
+["all games accessed",
+    {
+        "gameKey": "SCRAMBLED",
+        "free": true,
+        "cognitiveSkills": [
+            "AUDITORY_PERCEPTION",
+            "FOCUS_ATTENTION",
+            "VISUAL_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "NAVIGATE",
+        "free": false,
+        "cognitiveSkills": [
+            "DIVIDED_ATTENTION",
+            "WORKING_MEMORY",
+            "SHIFTING",
+            "AUDITORY_PERCEPTION",
+            "SPATIAL_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "COLOR_FRENZY",
+        "free": true,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "FOCUS_ATTENTION",
+            "ESTIMATION",
+            "PROCESSING_SPEED"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "PIRATE_ISLAND",
+        "free": true,
+        "cognitiveSkills": [
+            "SHORT_TERM_MEMORY",
+            "SPATIAL_PERCEPTION",
+            "PLANNING",
+            "FOCUS_ATTENTION",
+            "UPDATING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "NEURON_GRAPH",
+        "free": true,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "UPDATING",
+            "WORKING_MEMORY",
+            "PLANNING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WATCH_AND_CATCH",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_MATH_FRACTIONS",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_MATH_NATURAL",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "RECOGNITION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_MATH_NATURAL",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_MATH_NATURAL",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_MATH_ADDSUBT",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_MATH_PRACTMULTIPLICATION",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_MATH_DIVISION",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_LANG_ANTONYM",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_LANG_SYNONYM",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_LANG_ANTONYM",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_LANG_ANTONYM",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_LANG_SYNONYM",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_LANG_COLLECTNOUN",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_LANG_DEMONYM",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_LANG_COLLECTNOUN",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_LANG_WORDSFAMILY",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_LANG_DERIVATIVE",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MATH_LINES",
+        "free": true,
+        "cognitiveSkills": [
+            "PROCESSING_SPEED",
+            "VISUAL_SCANNING",
+            "SHORT_TERM_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MATH_TWINS",
+        "free": true,
+        "cognitiveSkills": [
+            "SPATIAL_PERCEPTION",
+            "FOCUS_ATTENTION",
+            "VISUAL_SCANNING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MATH_SUBTRACTION",
+        "free": true,
+        "cognitiveSkills": [
+            "PROCESSING_SPEED",
+            "WORKING_MEMORY",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "TENNIS_BOMB",
+        "free": true,
+        "cognitiveSkills": [
+            "EYE_HAND_COORDINATION",
+            "RESPONSE_TIME",
+            "VISUAL_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "TENNIS_TARGET",
+        "free": true,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "ESTIMATION",
+            "INHIBITION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "TENNIS_BULLING",
+        "free": true,
+        "cognitiveSkills": [
+            "ESTIMATION",
+            "SPATIAL_PERCEPTION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "SLICE_AND_DROP",
+        "free": true,
+        "cognitiveSkills": [
+            "PLANNING",
+            "ESTIMATION",
+            "SPATIAL_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRESHQUEEZE",
+        "free": true,
+        "cognitiveSkills": [
+            "PLANNING",
+            "SPATIAL_PERCEPTION",
+            "UPDATING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "STEADY_MOVES",
+        "free": true,
+        "cognitiveSkills": [
+            "PLANNING",
+            "SPATIAL_PERCEPTION",
+            "UPDATING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "BEE_BALLOON",
+        "free": true,
+        "cognitiveSkills": [
+            "EYE_HAND_COORDINATION",
+            "SHIFTING",
+            "RESPONSE_TIME"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MANDALA",
+        "free": true,
+        "cognitiveSkills": [
+            "VISUAL_SHORT_TERM_MEMORY",
+            "VISUAL_PERCEPTION",
+            "PLANNING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "APPRENTICE"
+    },
+    {
+        "gameKey": "CUT_THE_CAKE",
+        "free": true,
+        "cognitiveSkills": [
+            "SPATIAL_PERCEPTION",
+            "EYE_HAND_COORDINATION",
+            "RESPONSE_TIME"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_MATH_PRACTDIVISION",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_MATH_PRACTDIVISION",
+        "free": false,
+        "cognitiveSkills": [
+            "PLANNING",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MAHJONG",
+        "free": true,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "VISUAL_SCANNING",
+            "SPATIAL_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "NAME_ME",
+        "free": true,
+        "cognitiveSkills": [
+            "NAMING",
+            "VISUAL_PERCEPTION",
+            "WORKING_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "SIMON_SAYS",
+        "free": true,
+        "cognitiveSkills": [
+            "INHIBITION",
+            "AUDITORY_PERCEPTION",
+            "SHIFTING",
+            "CONTEXTUALIZED_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WINDOW_CLEANER",
+        "free": true,
+        "cognitiveSkills": [
+            "SPATIAL_PERCEPTION",
+            "EYE_HAND_COORDINATION",
+            "RESPONSE_TIME"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "SUDOKU_PUZZLE",
+        "free": true,
+        "cognitiveSkills": [
+            "PLANNING",
+            "SPATIAL_PERCEPTION",
+            "INHIBITION",
+            "AUDITORY_SHORT_TERM_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "DIGITS",
+        "free": true,
+        "cognitiveSkills": [
+            "VISUAL_SCANNING",
+            "WORKING_MEMORY",
+            "PROCESSING_SPEED"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CANDY_LINE_UP",
+        "free": true,
+        "cognitiveSkills": [
+            "PLANNING",
+            "WORKING_MEMORY",
+            "UPDATING",
+            "PROCESSING_SPEED"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "RIVAL_ORBS",
+        "free": true,
+        "cognitiveSkills": [
+            "EYE_HAND_COORDINATION",
+            "DIVIDED_ATTENTION",
+            "FOCUS_ATTENTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WITNESS",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_PERCEPTION",
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "PROCESSING_SPEED"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "SHAPE_THE_MEANING",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_PERCEPTION",
+            "DIVIDED_ATTENTION",
+            "SHIFTING",
+            "PROCESSING_SPEED"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "NEON_LIGHTS",
+        "free": true,
+        "cognitiveSkills": [
+            "EYE_HAND_COORDINATION",
+            "PROCESSING_SPEED",
+            "SPATIAL_PERCEPTION",
+            "VISUAL_SHORT_TERM_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "ANT_ESCAPE",
+        "free": true,
+        "cognitiveSkills": [
+            "ESTIMATION",
+            "PROCESSING_SPEED",
+            "UPDATING",
+            "INHIBITION",
+            "SPATIAL_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "TWIST_IT_ULTIMATE",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_SCANNING",
+            "VISUAL_PERCEPTION",
+            "PLANNING",
+            "FOCUS_ATTENTION",
+            "WIDTH_FIELD_VIEW"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "ROBOT",
+        "free": true,
+        "cognitiveSkills": [
+            "ESTIMATION",
+            "PLANNING",
+            "SPATIAL_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FIX_IT",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION",
+            "VISUAL_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CANDY_FACTORY",
+        "free": true,
+        "cognitiveSkills": [
+            "RECOGNITION",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "AUDITORY_SHORT_TERM_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_MATH_MULTIPLES",
+        "free": false,
+        "cognitiveSkills": [
+            "INHIBITION",
+            "RESPONSE_TIME",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CROSSROADS",
+        "free": true,
+        "cognitiveSkills": [
+            "DIVIDED_ATTENTION",
+            "ESTIMATION",
+            "UPDATING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_MATH_FRACTIONS",
+        "free": false,
+        "cognitiveSkills": [
+            "INHIBITION",
+            "RESPONSE_TIME",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FUEL_A_CAR",
+        "free": true,
+        "cognitiveSkills": [
+            "DIVIDED_ATTENTION",
+            "PROCESSING_SPEED",
+            "RESPONSE_TIME"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "JIGSAW_9",
+        "free": true,
+        "cognitiveSkills": [
+            "SPATIAL_PERCEPTION",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "PLANNING",
+            "VISUAL_MEMORY",
+            "CONTEXTUALIZED_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CHESS",
+        "free": false,
+        "cognitiveSkills": [
+            "SPATIAL_PERCEPTION",
+            "PLANNING",
+            "UPDATING",
+            "PROCESSING_SPEED",
+            "WORKING_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MIX_AND_MATCH",
+        "free": true,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "INHIBITION",
+            "PROCESSING_SPEED"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MOUSE_CHALLENGE",
+        "free": true,
+        "cognitiveSkills": [
+            "EYE_HAND_COORDINATION",
+            "SHIFTING",
+            "VISUAL_SCANNING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CHESS_PVP",
+        "free": false,
+        "cognitiveSkills": [
+            "SPATIAL_PERCEPTION",
+            "PLANNING",
+            "UPDATING",
+            "PROCESSING_SPEED",
+            "WORKING_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "PIECE_MAKING",
+        "free": true,
+        "cognitiveSkills": [
+            "RECOGNITION",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "VISUAL_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_MATH_MULTIPLES",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WATER_LILIES",
+        "free": true,
+        "cognitiveSkills": [
+            "SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY",
+            "WORKING_MEMORY",
+            "PLANNING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "TRAINEE"
+    },
+    {
+        "gameKey": "WHACK_A_MOLE",
+        "free": true,
+        "cognitiveSkills": [
+            "INHIBITION",
+            "RESPONSE_TIME",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_MATH_ROMAN",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WORD_QUEST",
+        "free": true,
+        "cognitiveSkills": [
+            "NAMING",
+            "VISUAL_SCANNING",
+            "VISUAL_PERCEPTION",
+            "WIDTH_FIELD_VIEW"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WORDS_BIRDS",
+        "free": true,
+        "cognitiveSkills": [
+            "NAMING",
+            "VISUAL_SCANNING",
+            "UPDATING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "TWIST_IT",
+        "free": true,
+        "cognitiveSkills": [
+            "VISUAL_SCANNING",
+            "VISUAL_PERCEPTION",
+            "PLANNING",
+            "FOCUS_ATTENTION",
+            "WIDTH_FIELD_VIEW"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "BLOCKBUILDER",
+        "free": true,
+        "cognitiveSkills": [
+            "SPATIAL_PERCEPTION",
+            "PLANNING",
+            "FOCUS_ATTENTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_MATH_FRACTIONS",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "RECOGNITION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_MATH_MULTIPLES",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "RECOGNITION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_MATH_ROMAN",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "RECOGNITION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_MATH_MULTIPLICATION",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_MATH_MULTIPLICATION",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_MATH_MULTIPLICATION",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "DRAGSTER_RACING",
+        "free": true,
+        "cognitiveSkills": [
+            "ESTIMATION",
+            "RESPONSE_TIME",
+            "UPDATING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "SAVE_THE_FROG",
+        "free": true,
+        "cognitiveSkills": [
+            "INHIBITION",
+            "RESPONSE_TIME",
+            "ESTIMATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "TRAINEE"
+    },
+    {
+        "gameKey": "ECHO_RACE",
+        "free": true,
+        "cognitiveSkills": [
+            "ESTIMATION",
+            "RESPONSE_TIME",
+            "UPDATING",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MELODY_MAYHEM",
+        "free": true,
+        "cognitiveSkills": [
+            "AUDITORY_PERCEPTION",
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "RECOGNITION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "AUDIO_TENNIS",
+        "free": true,
+        "cognitiveSkills": [
+            "AUDITORY_PERCEPTION",
+            "RECOGNITION",
+            "SPATIAL_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MARBLE_RACE",
+        "free": true,
+        "cognitiveSkills": [
+            "AUDITORY_PERCEPTION",
+            "NAMING",
+            "ESTIMATION",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MATH_MADNESS",
+        "free": true,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "RECOGNITION",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "TRAINEE"
+    },
+    {
+        "gameKey": "SPACE_RESCUE",
+        "free": true,
+        "cognitiveSkills": [
+            "CONTEXTUALIZED_MEMORY",
+            "RESPONSE_TIME",
+            "SPATIAL_PERCEPTION",
+            "ESTIMATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MELODY_MAZE",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_PERCEPTION",
+            "PROCESSING_SPEED",
+            "SHIFTING",
+            "ESTIMATION",
+            "WORKING_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "RESTAURANT",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_PERCEPTION",
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "WORKING_MEMORY",
+            "PROCESSING_SPEED"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CRAZY_FACTORY",
+        "free": true,
+        "cognitiveSkills": [
+            "PROCESSING_SPEED",
+            "SPATIAL_PERCEPTION",
+            "PLANNING",
+            "SHIFTING",
+            "UPDATING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "SOLITAIRE",
+        "free": true,
+        "cognitiveSkills": [
+            "SHORT_TERM_MEMORY",
+            "UPDATING",
+            "PLANNING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_MATH_ROMAN",
+        "free": false,
+        "cognitiveSkills": [
+            "INHIBITION",
+            "RESPONSE_TIME",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CROSSWORDS",
+        "free": false,
+        "cognitiveSkills": [
+            "NAMING",
+            "SPATIAL_PERCEPTION",
+            "WORKING_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_MATH_PRACTDIVISION",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_LANG_DERIVATIVE",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_LANG_WORDSFAMILY",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "LANE_SPLITTER",
+        "free": true,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "ESTIMATION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "TRAFFIC_MANAGER",
+        "free": true,
+        "cognitiveSkills": [
+            "DIVIDED_ATTENTION",
+            "PLANNING",
+            "ESTIMATION",
+            "UPDATING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "SNAKE",
+        "free": true,
+        "cognitiveSkills": [
+            "FOCUS_ATTENTION",
+            "VISUAL_SCANNING",
+            "INHIBITION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "BREAKOUT",
+        "free": true,
+        "cognitiveSkills": [
+            "ESTIMATION",
+            "DIVIDED_ATTENTION",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "BREAKOUT3D",
+        "free": true,
+        "cognitiveSkills": [
+            "SPATIAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "ESTIMATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "BLOCKOUT",
+        "free": true,
+        "cognitiveSkills": [
+            "PLANNING",
+            "PROCESSING_SPEED",
+            "SPATIAL_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "PENGUIN_MAZE",
+        "free": true,
+        "cognitiveSkills": [
+            "SPATIAL_PERCEPTION",
+            "PLANNING",
+            "INHIBITION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "PUZZLE_2D",
+        "free": true,
+        "cognitiveSkills": [
+            "WORKING_MEMORY",
+            "VISUAL_PERCEPTION",
+            "SPATIAL_PERCEPTION",
+            "VISUAL_SCANNING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "PUZZLE_3D",
+        "free": true,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "SPATIAL_PERCEPTION",
+            "WORKING_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "TRAINEE"
+    },
+    {
+        "gameKey": "FIND_THE_PUP",
+        "free": true,
+        "cognitiveSkills": [
+            "FOCUS_ATTENTION",
+            "VISUAL_SCANNING",
+            "INHIBITION",
+            "SPATIAL_PERCEPTION",
+            "AUDITORY_PERCEPTION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MAHJONG_ULTIMATE",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "SPATIAL_PERCEPTION",
+            "VISUAL_SCANNING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "MINI_CROSSWORD",
+        "free": false,
+        "cognitiveSkills": [
+            "NAMING",
+            "SPATIAL_PERCEPTION",
+            "WORKING_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_MATH_ADDSUBT",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_MATH_ADDSUBT",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_MATH_DIVISION",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_MATH_PRACTMULTIPLICATION",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_MATH_DIVISION",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_MATH_PRACTMULTIPLICATION",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_LANG_SYNONYM",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "FRF_LANG_DEMONYM",
+        "free": false,
+        "cognitiveSkills": [
+            "VISUAL_PERCEPTION",
+            "RESPONSE_TIME",
+            "EYE_HAND_COORDINATION"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_LANG_COLLECTNOUN",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "CAF_LANG_DEMONYM",
+        "free": false,
+        "cognitiveSkills": [
+            "AUDITORY_SHORT_TERM_MEMORY",
+            "VISUAL_SHORT_TERM_MEMORY",
+            "SHORT_TERM_MEMORY",
+            "VISUAL_MEMORY"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_LANG_DERIVATIVE",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    },
+    {
+        "gameKey": "WAM_LANG_WORDSFAMILY",
+        "free": false,
+        "cognitiveSkills": [
+            "RESPONSE_TIME",
+            "INHIBITION",
+            "SHIFTING"
+        ],
+        "openChallenges": 0,
+        "friendsChallenges": 0,
+        "numberOfGamesPlayed": 0,
+        "taskLeague": "BEGINNER"
+    }
+]

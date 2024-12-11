@@ -3,6 +3,8 @@ import axios from 'axios';
 import { CognifitSdk } from '@cognifit/launcher-js-sdk';
 import { CognifitSdkConfig } from '@cognifit/launcher-js-sdk/lib/lib/cognifit.sdk.config';
 import { useEffect, useState } from "react";
+  const url = `${import.meta.env.VITE_BASE_URL}/api/auth/authenticate`;
+    console.log(url);
 export const ActivityView = () => {
     const navigate = useNavigate();
     const [searchParams] = useSearchParams();
@@ -12,7 +14,7 @@ export const ActivityView = () => {
     const [token, setToken] = useState('');
     async function getAccessToken() {
         try {
-            const response = await axios.get(`${import.meta.env.VITE_BASE_URL}/api/auth/authenticate`);
+            const response = await axios.get(url);
             if (response.status === 200) {
                 const { token:{access_token} } = response.data;
                 setToken(access_token);

@@ -37,8 +37,52 @@ export const ResultsView = () => {
         const oldest = data[data.length - 1][type].find(item => item.key === key)?.value || 0;
         return ((latest - oldest) / oldest * 100).toFixed(1);
     };
+    const getRemarks = (value, type) => {
+        const baseScore = 800;
+        const percentage = (value / baseScore) * 100;
+        
+        if (percentage >= 80) return { text: 'Excellent Performance', color: 'success.main' };
+        if (percentage >= 60) return { text: 'Good Progress', color: 'info.main' };
+        if (percentage >= 40) return { text: 'Room for Improvement', color: 'warning.main' };
+        return { text: 'Needs Focus', color: 'error.main' };
+    };
 
     // Chart configurations
+       const lineChartOptions = {
+        responsive: true,
+        plugins: {
+            legend: {
+                position: 'top',
+            },
+            title: {
+                display: true,
+                text: 'Progress Timeline',
+                font: { size: 16 }
+            },
+            subtitle: {
+                display: true,
+                text: 'Track your cognitive improvement over time',
+                padding: { bottom: 10 }
+            }
+        }
+    };
+        const radarChartOptions = {
+        plugins: {
+            legend: {
+                position: 'top',
+            },
+            title: {
+                display: true,
+                text: 'Skills Distribution',
+                font: { size: 16 }
+            },
+            subtitle: {
+                display: true,
+                text: 'Current proficiency across different cognitive skills',
+                padding: { bottom: 10 }
+            }
+        }
+    };
     const categoryProgressData = {
         labels: historicalData.map(data => data.date),
         datasets: historicalData[0].categories.map((category, index) => ({
@@ -142,7 +186,11 @@ export const ResultsView = () => {
                             <Typography variant="h6" gutterBottom>
                                 Skills Overview
                             </Typography>
-                            <Radar data={skillsRadarData} />
+                            <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
+                                This radar chart shows your proficiency across different cognitive skills. 
+                                Larger area coverage indicates better overall performance.
+                            </Typography>
+                            <Radar data={skillsRadarData} options={radarChartOptions} />
                         </Paper>
                     </Grid>
 
@@ -200,7 +248,41 @@ export const ResultsView = () => {
 
             {selectedTab === 2 && (
                 <Grid container spacing={3}>
-                    {/* Add detailed category analysis here */}
+                    <Grid item xs={12} md={4}>
+                        <FormControl fullWidth>
+                            <InputLabel>Select Task</InputLabel>
+                            <Select
+                                value={selectedTask}
+                                onChange={(e) => setSelectedTask(e.target.value)}
+                            >
+                                {historicalData[0].tasks.map(task => (
+                                    <MenuItem key={task.key} value={task.key}>
+                                        {task.key.replace(/_/g, ' ')}
+                                    </MenuItem>
+                                ))}
+                            </Select>
+                        </FormControl>
+                        
+                        <Card sx={{ mt: 3 }}>
+                            <CardContent>
+                                <Typography variant="h6" gutterBottom>
+                                    Task Improvement
+                                </Typography>
+                                <Typography variant="h4" color="primary">
+                                    {calculateImprovement(historicalData, selectedTask, 'tasks')}%
+                                </Typography>
+                            </CardContent>
+                        </Card>
+                    </Grid>
+                    
+                    <Grid item xs={12} md={8}>
+                        <Paper sx={{ p: 2 }}>
+                            <Typography variant="h6" gutterBottom>
+                                Task Progress Over Time
+                            </Typography>
+                            <Line data={selectedTaskProgress} />
+                        </Paper>
+                    </Grid>
                 </Grid>
             )}
         </Container>

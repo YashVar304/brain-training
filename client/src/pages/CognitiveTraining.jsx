@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import Slider from 'react-slick';
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
+import { allTrainings,allGames } from "../data";
 
 // Custom Previous Arrow Component
 const PrevArrow = ({ onClick }) => (
@@ -33,16 +34,8 @@ export const CognitiveTraining = () => {
   const [training,setTraining] = useState([]);
 
   useEffect(() => {
-    fetch(url)
-      .then((res) => res.json())
-      .then((data) => {
-        console.log(data);
-        setGames(data.games);
-      });
-      fetch(`${import.meta.env.VITE_BASE_URL}/api/training`).then((res)=>res.json()).then((data)=>{
-        console.log(data);
-        setTraining(data.training);
-      })
+    setTraining(allTrainings);
+    setGames(allGames);
   }, []);
 
   const settings = {

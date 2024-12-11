@@ -30,6 +30,7 @@ export const CognitiveTraining = () => {
   const navigate = useNavigate();
   const url = `${import.meta.env.VITE_BASE_URL}/api/games`;
   const [games, setGames] = useState([]);
+  const [training,setTraining] = useState([]);
 
   useEffect(() => {
     fetch(url)
@@ -38,10 +39,14 @@ export const CognitiveTraining = () => {
         console.log(data);
         setGames(data.games);
       });
+      fetch(`${import.meta.env.VITE_BASE_URL}/api/training`).then((res)=>res.json()).then((data)=>{
+        console.log(data);
+        setTraining(data.training);
+      })
   }, []);
 
   const settings = {
-    dots: true,
+
     infinite: true,
     speed: 600,
     slidesToShow: 5,
@@ -97,6 +102,24 @@ export const CognitiveTraining = () => {
                 imageUrl={game.assets.images.icon}
                 buttonDisplay={true}
                 navigateTo={`/activity/play?type=GAME&key=${game.key}`}
+              />
+            </div>
+          </div>
+        ))}
+      </Slider>
+      <h2 className="text-center text-2xl font-bold text-primary mb-6 mt-8">
+        Explore Cognitive Training Activities
+      </h2>
+      <Slider {...settings}>
+        {training.map((training) => (
+          <div key={training.key} className="px-2">
+            <div className=" rounded-lg shadow-md p-4 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+              <CardComponent
+                title={training.assets.titles.en}
+                category="Training"
+                imageUrl={training.assets.images.scareIconZodiac}
+                buttonDisplay={true}
+                navigateTo={`/activity/play?type=TRAINING&key=${training.key}`}
               />
             </div>
           </div>

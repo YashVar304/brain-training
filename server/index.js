@@ -2,7 +2,7 @@ const express = require('express');
 const cors = require('cors')
 const {getAccessTokenFromCognifit} = require('./getAccessToken');
 const {getGamesScoresOnly, getAllScoresAndSkills} = require('./getScores');
-const {fetchGame} = require('./fetchGame');
+const {fetchGame,fetchTraining} = require('./fetchGame');
 const app = express();
 app.use(express.json());
 const port = process.env.PORT || 4400;
@@ -48,6 +48,14 @@ app.get('/api/games',async(req,res)=>{
     return res.status(403);
   }
 
+})
+app.get('/api/training',async(req,res)=>{
+  const training = await fetchTraining();
+  if(training){
+    return res.status(200).json({training:training});
+  } else {
+    return res.status(403);
+  }
 })
 
 app.listen(port, () => {

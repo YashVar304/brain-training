@@ -12,7 +12,7 @@ export const ActivityView = () => {
     const [token, setToken] = useState('');
     async function getAccessToken() {
         try {
-            const response = await axios.get('http://localhost:4400/api/auth/authenticate');
+            const response = await axios.get(`${import.meta.env.VITE_BASE_URL}/api/auth/authenticate`);
             if (response.status === 200) {
                 const { token:{access_token} } = response.data;
                 setToken(access_token);

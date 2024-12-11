@@ -10,7 +10,15 @@ async function fetchGame(){
         return err.message;
     }
 }
-
+async function fetchTraining(){
+    try {
+        const response = await axios.get(`https://api.cognifit.com/programs/trainings?client_id=${process.env.CLIENT_ID}`)
+        return response.data;
+    } catch (error) {
+        
+    }
+}
 module.exports = {
-    fetchGame
+    fetchGame,
+    fetchTraining
 }

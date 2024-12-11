@@ -4,9 +4,8 @@ const {getAccessTokenFromCognifit} = require('./getAccessToken');
 const {getGamesScoresOnly, getAllScoresAndSkills} = require('./getScores');
 const app = express();
 app.use(express.json());
-const port = 4400;
-
-
+const port = process.env.PORT || 4400;
+require('dotenv').config();
 // Apply CORS middleware before other middleware and routes
 app.use(cors());
 app.get('/', (req, res) => {
@@ -17,7 +16,7 @@ app.get('/', (req, res) => {
 app.get('/api/auth/scores-games', async (req, res) => {
   try {
     const scores = await getGamesScoresOnly();
-    
+
     return res.status(200).json({ scores });
   }
   catch (err) {

@@ -151,7 +151,6 @@ export const CognitiveTraining = () => {
     </div>
   </div>
 ))}
-
-    </div>
+  </div>
   );
 };

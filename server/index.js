@@ -58,6 +58,22 @@ app.get('/api/training',async(req,res)=>{
   }
 })
 
+app.post('/daily-action', async (req, res) => {
+  try {
+    const userId = req.body.userId; // Assuming user ID is sent in the request body
+
+    if (!userId) {
+      return res.status(400).json({ error: 'User ID is required' });
+    }
+
+    const streak = await updateStreak(userId);
+    res.json({ message: 'Streak updated successfully', streak });
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({ error: 'An error occurred while updating the streak' });
+  }
+})
+
 app.listen(port, () => {
     console.log(`Server is running on port ${port}`);
 })

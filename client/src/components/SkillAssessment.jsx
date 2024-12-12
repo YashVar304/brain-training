@@ -1,4 +1,13 @@
+import { useState } from 'react';
+import { allGames,allTrainings } from '../data';
+import CardComponent from './CardComponent';
+import { useNavigate } from 'react-router-dom';
+
 export default function SkillAssessment() {
+    const navigate = useNavigate();
+    const trainingToShow = allTrainings.slice(0, 6); // Show only 6 by default
+    const gamesToShow = allGames.slice(0, 6); // Show only 6 by default
+
     return (
         <div className="min-h-screen bg-gray-50 p-8">
             <div className="mx-auto max-w-4xl">
@@ -11,9 +20,9 @@ export default function SkillAssessment() {
                 {/* Assessment Progress */}
                 <div className="bg-white rounded-lg shadow-sm p-6 mb-6">
                     <h2 className="text-lg font-semibold text-gray-900 mb-6">Your Assessment Progress</h2>
-                    <div className="grid md:grid-cols-3 gap-6">
+                    <div className="grid grid-cols-3 md:grid-cols-1 gap-6">
                         {/* Technical Skills */}
-                        <div className="space-y-2">
+                        <div className="space-y-2 ">
                             <div className="flex justify-between text-sm">
                                 <span className="text-gray-700">Technical Skills</span>
                                 <span className="text-purple-600">8/10</span>
@@ -22,7 +31,6 @@ export default function SkillAssessment() {
                                 <div className="h-2 bg-purple-600 rounded-full" style={{ width: '80%' }}></div>
                             </div>
                         </div>
-
                         {/* Soft Skills */}
                         <div className="space-y-2">
                             <div className="flex justify-between text-sm">
@@ -33,7 +41,6 @@ export default function SkillAssessment() {
                                 <div className="h-2 bg-purple-600 rounded-full" style={{ width: '60%' }}></div>
                             </div>
                         </div>
-
                         {/* Cognitive Skills */}
                         <div className="space-y-2">
                             <div className="flex justify-between text-sm">
@@ -50,49 +57,56 @@ export default function SkillAssessment() {
                 {/* Available Assessments */}
                 <div className="bg-white rounded-lg shadow-sm p-6 mb-6">
                     <h2 className="text-lg font-semibold text-gray-900 mb-6">Available Assessments</h2>
-                    <div className="space-y-4">
-                        {/* Technical Assessment */}
-                        <div className="flex items-center justify-between p-4 border rounded-lg">
-                            <div>
-                                <h3 className="font-medium text-gray-900">Technical Proficiency Assessment</h3>
-                                <p className="text-sm text-gray-600">Evaluate your technical skills and knowledge</p>
-                                <div className="flex items-center gap-4 mt-2 text-sm text-gray-500">
-                                    <span className="flex items-center">
-                                        <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                                        </svg>
-                                        45 minutes
-                                    </span>
-                                    <span>30 questions</span>
+                    <div className=" grid grid-cols-1 md:grid-cols-3 gap-4">
+                        {gamesToShow.map((game) => (
+                            <div key={game.key} className="px-2">
+                                <div className="rounded-lg shadow-md p-4 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                                    <CardComponent
+                                        title={game.assets.titles.en}
+                                        category="Game"
+                                        imageUrl={game.assets.images.icon}
+                                        buttonDisplay={true}
+                                        navigateTo={`/activity/play?type=GAME&key=${game.key}`}
+                                    />
                                 </div>
                             </div>
-                            <button className="px-6 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors">
-                                Start
-                            </button>
-                        </div>
-
-                        {/* Cognitive Assessment */}
-                        <div className="flex items-center justify-between p-4 border rounded-lg">
-                            <div>
-                                <h3 className="font-medium text-gray-900">Cognitive Abilities Test</h3>
-                                <p className="text-sm text-gray-600">Assess problem-solving and analytical thinking</p>
-                                <div className="flex items-center gap-4 mt-2 text-sm text-gray-500">
-                                    <span className="flex items-center">
-                                        <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                                        </svg>
-                                        60 minutes
-                                    </span>
-                                    <span className="flex items-center">
-                                        <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
-                                        </svg>
-                                        Various exercises
-                                    </span>
+                        ))}
+                    </div>
+                    {/* See More Button */}
+                    <div className="text-center mt-6">
+                        <button
+                            className="px-4 py-2 bg-gray-100 text-gray-600 rounded-lg hover:bg-gray-200 transition-colors"
+                            onClick={() => navigate('/cognitive-training') }
+                        >
+                            See More
+                        </button>
+                    </div>
+                </div>
+                <div className="bg-white rounded-lg shadow-sm p-6 mb-6">
+                    <h2 className="text-lg font-semibold text-gray-900 mb-6">Available Trainings</h2>
+                    <div className="space-y-4 grid grid-cols-3 gap-4">
+                        {trainingToShow.map((training) => (
+                            <div key={training.key} className="px-2">
+                                <div className="rounded-lg shadow-md p-4 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                                    <CardComponent
+                                        title={training.assets.titles.en}
+                                        category="Game"
+                                        imageUrl={training.assets.images.scareIconZodiac}
+                                        buttonDisplay={true}
+                                        navigateTo={`/activity/play?type=TRAINING&key=${training.key}`}
+                                    />
                                 </div>
                             </div>
-                            <span className="px-4 py-2 bg-gray-100 text-gray-600 rounded-lg">Coming Soon</span>
-                        </div>
+                        ))}
+                    </div>
+                    {/* See More Button */}
+                    <div className="text-center mt-6">
+                    <button
+                            className="px-4 py-2 bg-gray-100 text-gray-600 rounded-lg hover:bg-gray-200 transition-colors"
+                            onClick={() => navigate('/cognitive-training') }
+                        >
+                            See More
+                        </button>
                     </div>
                 </div>
 
@@ -110,7 +124,6 @@ export default function SkillAssessment() {
                                 <div className="h-2 bg-purple-600 rounded-full" style={{ width: '85%' }}></div>
                             </div>
                         </div>
-
                         {/* Communication */}
                         <div className="space-y-2">
                             <div className="flex justify-between text-sm">
@@ -121,7 +134,6 @@ export default function SkillAssessment() {
                                 <div className="h-2 bg-purple-600 rounded-full" style={{ width: '75%' }}></div>
                             </div>
                         </div>
-
                         {/* Leadership */}
                         <div className="space-y-2">
                             <div className="flex justify-between text-sm">
@@ -132,7 +144,6 @@ export default function SkillAssessment() {
                                 <div className="h-2 bg-purple-600 rounded-full" style={{ width: '70%' }}></div>
                             </div>
                         </div>
-
                         {/* Adaptability */}
                         <div className="space-y-2">
                             <div className="flex justify-between text-sm">
@@ -157,6 +168,5 @@ export default function SkillAssessment() {
                 </div>
             </div>
         </div>
-    )
+    );
 }
-

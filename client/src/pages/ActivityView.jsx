@@ -1,4 +1,5 @@
 import { useNavigate, useSearchParams } from "react-router-dom"
+import { getHistoryGamesResults, getHistoryTrainingResults } from '../utils/getLatestUserScores';
 import axios from 'axios';
 import { CognifitSdk } from '@cognifit/launcher-js-sdk';
 import { CognifitSdkConfig } from '@cognifit/launcher-js-sdk/lib/lib/cognifit.sdk.config';
@@ -55,6 +56,8 @@ export const ActivityView = () => {
                         if (cognifitSdkResponse.isSessionCompleted()) {
                             cognifitSdkResponse.typeValue;
                             cognifitSdkResponse.keyValue;
+                            getHistoryGamesResults();
+                            getHistoryTrainingResults();
                             navigate('/activity/session/results')
                         }
                         if (cognifitSdkResponse.isSessionAborted()) {

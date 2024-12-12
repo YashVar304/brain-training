@@ -2577,3 +2577,537 @@ export const allGames=[
       },
     },
   ];
+export const allSkills=[
+  {
+    key: 'AUDITORY_PERCEPTION',
+    desc: 'Auditory perception is the ability to perceive and understand sounds and the differences between sounds. This is extremely important for language, as spoken words are understood based on their different tones. The ability to distinguish between foreground and background noises is also important to be able to focus on key sounds and ignore those that are unimportant, as to not be overwhelmed by the vast amount of noise.'
+  },
+  {
+    key: 'AUDITORY_SHORT_TERM_MEMORY',
+    desc: 'Phonological Short-term Memory is the ability to remember phonological information over a brief period of time (in the order of seconds). We use this type of memory when we repeat a telephone number in our head in order to dial it on our phone. '
+  },
+  {
+    key: 'CONTEXTUALIZED_MEMORY',
+    desc: "Contextual Memory is the conscious recall of the source and circumstances of a specific memory. Such recall may include time, place, people, emotion or any other contextual information related to a memory event. Partial or erroneous encoding of the contextual details of an event while it happens may occur due to time constraints, high levels of stress, distractions or poor information processing skills. For example, you hear a song and, although new to you, it sounds familiar. You try to remember when and where you heard it before. You search your memory and remember that you first heard it on the radio, three days ago, as you were driving to the supermarket with your daughter. You also remember that, although you liked the song, your daughter impatiently turned off the radio.<br /><br /><b>Example:</b> Somebody tells you a story and you realize that you heard it before. You think about it and remember that you heard it on a rainy afternoon from your grandmother several years ago.<br /><br /><b>Example:</b> You know that your friend's daughter has moved to France. You want to remember where in France. You search your memory and remember that it is Toulouse and that you learnt about it from a farewell e-mail that she sent you and all her acquaintances a year ago."
+  },
+  {
+    key: 'DIVIDED_ATTENTION',
+    desc: "Divided Attention is the ability to successfully execute more than one action at a time, while paying attention to two or more channels of information/modalities. When people perform a number of tasks in parallel, they must divide their attention, which may weaken performance. Studies suggest that with practice, we can better perform several tasks at a time.<br /><br />Daily life often demands that we divide our attention. While driving, we may be listening to the radio while paying attention to the road. Simultaneously, we must monitor ourselves and the actions of others to plan our next step. If divided attention declines, our chances of handling two different tasks at once, say, preparing a meal and talking on the phone, will suffer.<br /><br /><b>Example:</b> You gladly agreed to give a colleague a ride home. As he is eager to discuss office gossip with you, you divide your attention between the highway and a story about the new up-and-coming star at Human Resources.<br /><br /><b>Example:</b> You are at a meeting, listening to your colleague's presentation. Your turn to speak is next and, as you are listening, you are also rapidly reviewing your notes. You might decide to divide your attention so that listening to your colleague is of primary importance and checking your notes is of secondary importance. Training of attention increases the amount of attentional resources available for information processing so that both tasks can be carried out simultaneously."
+  },
+  {
+    key: 'ESTIMATION',
+    desc: "Estimation (distance, speed, time) is the capacity to estimate an object's future location based on its current speed and distance.<br /><br /><b>Example:</b> When driving your car, you try to merge onto the highway into the right lane. You are required to properly evaluate your speed compared to other vehicles moving from the left lane to the right lane. You must ensure that other vehicles will not have to swerve or slow down abruptly."
+  },
+  {
+    key: 'EYE_HAND_COORDINATION',
+    desc: 'Hand-eye Coordination is the level of sensitivity with which the hand and eye are synchronized. This ability uses the eyes to direct attention and the hands to execute a task. It is a complex skill, as we must guide our hand movements according to visual stimuli and feedback.<br /><br />Hand-eye coordination is utilized in many daily activities. Without it, we would be unable to perform simple tasks like writing, cooking, moving objects, typing, or performing nearly every function of daily life.<br /><br /><b>Example:</b> Realizing you are in need of cash, you drive to the nearest ATM machine. There, your brain coordinates between your eyes and hand so you can successfully insert the magnetic card, punch in the secret code, and extract the money.<br /><br /><b>Example:</b> Driving requires uninterrupted hand-eye coordination. Based on the road-related information relayed by the eyes, the hands constantly act upon the wheel. Hitting nails, fitting a key to a lock closing buttons, knitting, weaving, sewing and writing are other activities which require hand-eye coordination.'
+  },
+  {
+    key: 'FOCUS_ATTENTION',
+    desc: 'Focus is the ability to sort different visual and auditory stimuli so as to prioritize actions. It often requires ignoring certain irrelevant information in order to successfully allocate attention to another. This ability is developed through the years and is action-specific.<br /><br /><b>Example:</b> One of the most interesting manifestations of this ability is "The Cocktail Party effect": have you ever stood in a room full of people chatting and suddenly noticed someone discussing your name. This ability to sort out certain information from other irrelevant ones is the ability to focus.'
+  },
+  {
+    key: 'INHIBITION',
+    desc: "Inhibition is the ability to ignore irrelevant stimuli or suppress irrelevant reactions while performing a task.<br /><br />Inhibition includes the deliberate prevention of an act, behavior or response, when it is not desirable. At work, for example, we must sometimes ignore our co-workers' conversations and focus our attention on our own tasks. Training this ability helps us concentrate on relevant activities while ignoring disturbing stimuli. It will enable you, for example, to write a letter while the television is on.<br /><br /><b>Example:</b> Has someone close to you recently changed his home phone number? If so, you know that you needed to inhibit the action of dialing the old phone number after the change.<br /><br /><b>Example:</b> As soon as you notice that a green light has changed to a red light you quickly inhibit the action of using the accelerator and, instead press the brakes."
+  },
+  {
+    key: 'NAMING',
+    desc: "Naming is the ability to retrieve a word from our semantic lexicon and is considered to be a basic ability and developmental skill. Throughout our lives, we learn the names of the objects and people around us. Good naming requires strong memory storage and retrieval. It is easier to retrieve familiar and common words than uncommon ones. We need intact naming ability to express ourselves clearly.<br /><br />Examples of naming include trying to remember a person's or object's name, or finding the appropriate answer for a crossword puzzle. Training your naming ability will activate your lexicon and prevent you from forgetting words.<br /><br /><b>Example:</b> You walk down the street and see someone who went to high school with you. You struggle a bit to remember his name. When it finally pops into your head, you approach him and catch up on recent news.<br /><br /><b>Example:</b> You are giving directions to someone and suddenly you cannot remember the name of a nearby and well-known street which he must cross."
+  },
+  {
+    key: 'PLANNING',
+    desc: `Planning is the ability to "think ahead", to mentally anticipate the correct way to execute a task.<br /><br />This ability involves selecting the activities required to achieve a goal, deciding on their appropriate order, and creating a plan. It necessitates approaching the issue at hand, bringing to it appropriate knowledge, choosing specific actions and allocating cognitive resources. When setting up the day's schedule, we must consider the tasks that need to be done, where we must go, task priorities and the time required to complete each task. Planning demands creativity that activates the brain and helps to maintain cognitive resources. It reduces cognitive decline that can result in lost time and energy. Decreased planning ability will make things difficult when, for example, you arrange a gathering that involves sending invitations, making phone calls and buying food.<br /><br /><b>Example:</b> Your day is going to be hectic: between work, the bank, the gym and the family dinner, you plan everything on your schedule and get it all done.`
+  },
+  {
+    key: 'PROCESSING_SPEED',
+    desc: 'Processing Speed involves the ability to fluently perform easy or over-learned tasks. It relates to the ability to process information automatically and therefore speedily, without intentional thinking through. Faster processing speed means more efficient thinking and learning.<br /><br /><b>Example:</b> recognize simple visual patterns in visual scanning tasks, take tests that require simple decision making, perform basic arithmetic calculations, manipulating numbers or perform reasoning tasks under time pressure.'
+  },
+  {
+    key: 'RECOGNITION',
+    desc: 'Recognition is the ability to retrieve information from the past and to recognize certain events, places or other information. It is a key process of memory along with encoding and storage. It is also serve as your capacity to recognize objects around you.<br /><br /><b>Example:</b> In daily life, there a many different type of chairs (wheels, 4-leg, leather) but still you can recognize immediately that this is a chair even if it is the first time that you see the model.'
+  },
+  {
+    key: 'RESPONSE_TIME',
+    desc: 'Response Time is the ability to perceive and process a simple stimulus and respond to it. All actions are affected by our processing speed. Longer response time means poorer execution of various actions, even simple ones. For example, when driving, you may suddenly need to step on the brakes to avoid a collision.<br /><br />Every millisecond of response time is crucial. For this reason, regular practice, on the level of milliseconds, is of utmost importance.<br /><br /><b>Example:</b> While driving, the car in front of you brakes suddenly. To avoid a collision, you need to respond quickly by slamming on the brakes.'
+  },
+  {
+    key: 'SHIFTING',
+    desc: "Shifting is a mental process during which people redirect their focused attention from one channel of information to another as quickly as possible or change the course of their actions while maintaining accurate performance.<br /><br />Shifting can be initiated consciously or unconsciously by a stimulus in our surroundings or by habit. For example, while talking on the phone, we may have to switch to preventing a small grandchild from touching a sharp object. Many older people encounter shifting problems; they may find it difficult and frustrating to try to change their thinking, routines or actions. Those who do not train their shifting ability may have problems changing undesirable habits.<br /><br /><b>Example:</b> You are babysitting your new-born grandchild. He is sound asleep and you take the time to read an interesting article in today's paper. You immediately shift your attention when you hear the baby cry, and rush over to attend to his needs."
+  },
+  {
+    key: 'SHORT_TERM_MEMORY',
+    desc: 'Short-term memory is the ability to hold a small amount of information in a readily, available state for a short period of time. Usually the duration and the capacity to retrieve a short-term memory is just for a few seconds. Working memory should be distinguished from short-term memory as it refers to the structures and processes that are used to store and retrieve information in the short-term.<br /><br /><b>Example:</b> A famous example is that we have at best the capacity to remember 7 ± 2 elements at all time in our short-term memory.'
+  },
+  {
+    key: 'SPATIAL_PERCEPTION',
+    desc: 'Spatial Perception is the ability to evaluate how things are arranged in space, and investigate their relations in the environment. Good spatial perception allows us to grasp the arrangement of our surroundings and our relationship to them. It keeps us from constantly colliding with the objects around us. When shopping, for instance, we must perceive the "layout" of a department store and comprehend the position of the entrance, various departments and restrooms.<br /><br /><b>Example:</b> You decided to check out the new coffee shop in the shopping mall. Upon arriving, you take a look at the floor map, perceive the location of the desired coffee shop, and get there in time for an afternoon cappuccino.'
+  },
+  {
+    key: 'UPDATING',
+    desc: 'Updating is the ability to respond in a flexible and adaptive manner in order to keep up with the changes in the environment. Updating is part of a bigger structure called "executive functions". Executive functions are a cognitive system that controls and manages other cognitive processes. For example, during the period of road repairs you need to change your permanent route and use the new route until the repairs are finished.<br /><br /><b>Example:</b> For security reasons, you have to update your online passwords from time to time. When doing so, you have to update this information in your memory in order to successfully log in to your e-mail or bank account the next time.'
+  },
+  {
+    key: 'VISUAL_MEMORY',
+    desc: 'Non-verbal Memory is the ability to store and retrieve information which are non-verbal by nature. While verbal memory is memory encoded in language, non-verbal memory is memory for events and information that are not encoded in language. Verbal memory tends to be impaired by damage to language centers of the brain, typically in the left hemisphere. Non-verbal memory may be relatively impaired by damage to the right hemisphere.<br /><br /><b>Example:</b> The scent of a perfume can trigger a non-verbal memory of an event of your past that you associate with that particular scent.'
+  },
+  {
+    key: 'VISUAL_PERCEPTION',
+    desc: 'Visual Perception is the ability to interpret information from the effects of visible light reaching the eye. The resulting perception is also known as eyesight, sight, or vision. We see images as a whole rather than in parts. However, images can be broken down into their visual elements: line, shape, texture, and color. These elements are to images as grammar is to language. Together these elements allow our eyes to see full images and our brain to recognize them.<br /><br /><b>Example:</b> You walk down a street looking at a bus on the street. As you approach the bus, its image on the retina of your eye gets larger and larger. Certain proportions change also. Yet, your brain does not interpret these changes as real changes in the bus itself. It continues to "see" the bus as the same object no matter how close or how far you are from it.'
+  },
+  {
+    key: 'VISUAL_SCANNING',
+    desc: 'Visual Scanning is the ability to actively find relevant information in our surroundings quickly and efficiently.<br /><br />Examples of visual scanning are spotting a certain person in a crowded restaurant or finding a specific location on a map. Lack of visual scanning reduces the speed and the accuracy of our reactions and responses. For example, when driving, insufficient scanning may cause an accident or confront us with a dangerous situation. At work, it may cause us to search our desks for a specific paper for longer than necessary.<br /><br /><b>Example:</b> You are flying to Las Vegas for a vacation and you have to catch a connecting flight. Your first flight was delayed, so you barely have the time to make the connection. You scan the flight departures board, locate the departure gate, and make it just in time!'
+  },
+  {
+    key: 'VISUAL_SHORT_TERM_MEMORY',
+    desc: 'Visual Short-term Memory is the ability to temporarily retain a small amount of visual information – shapes, colors, relative locations, or movement directions – active and available for a short period of time.<br /><br />Visual Short-term Memory allows discrimination between objects based on visual perception only. For example, you try to remember which vitamin pill of the several vitamins you had taken a few seconds ago.<br /><br /><b>Example:</b> While driving on a new road, you pass a sign showing the 4 next closest destinations. After a few seconds you try to remember how many miles appeared next to your destination on that sign.'
+  },
+  {
+    key: 'WIDTH_FIELD_VIEW',
+    desc: 'Width of Field of View corresponds to amount of information we receive from around when looking straight ahead.<br /><br /><b>Example:</b> When driving, you do not notice a pedestrian who starts walking on the pedestrian crossing on the right of your field of view because you are looking ahead where your field of vision is narrow.'
+  },
+  {
+    key: 'WORKING_MEMORY',
+    desc: 'Working Memory refers to the temporary storage and manipulation of the information necessary for complex cognitive tasks such as language comprehension, learning and reasoning. Working memory, which is generally considered to have limited capacity, requires the simultaneous storage and processing of information. This ability stresses the manipulation, rather than passive maintenance, of information.<br /><br /><b>Example:</b> While at the supermarket, you realize that you left your credit card at home and that you have $50 in cash. You look at your cart and add the prices of all the items there while remembering the overall sum. You then conclude that you cannot buy anything else and move to the checkout.'
+  }
+]
+export const singleTaskAssessments=[
+    {
+        "key": "AUDITORY_COMPREHENSION_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Auditory Comprehension Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit Auditory Comprehension Test is based on the Sentence Comprehension Test, included in the Verb and Sentence Test (VAST; Bastiaanse et al., 2003). This task provides an assessment of the user's ability to understand a series of auditory descriptions and to identify the visual representation of each description among a series of three images."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_198_icon_pcw0ST"
+            }
+        },
+        "estimatedTime": 120,
+        "tasks": [
+            "AUDITORY_COMPREHENSION"
+        ]
+    },
+    {
+        "key": "READING_ALOUD_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Reading Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit Reading Test is based on classic reading comprehension tests, such as the Woodcock Reading Mastery Test (Woodcock, 2011). This task seeks to measure the user's speed, accuracy, and reading comprehension through reading a text aloud and the answers given to a series of questions about the read text."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_194_icon_nANkNa"
+            }
+        },
+        "estimatedTime": 180,
+        "tasks": [
+            "READING_ALOUD"
+        ]
+    },
+    {
+        "key": "VOCABULARY_TEST_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Vocabulary Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit Vocabulary Test is a digitized reinterpretation of the classic Boston Naming Test (Kaplan et al., 1983) and by the vocabulary test from the WAIS-III (Wechsler, 1997). This task will allow us to know the user's level of vocabulary and naming, i.e. the ability to access the person's verbal lexicon."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_192_icon_wMB0fm"
+            }
+        },
+        "estimatedTime": 180,
+        "tasks": [
+            "VOCABULARY_TEST"
+        ]
+    },
+    {
+        "key": "VERBAL_FLUENCY_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Verbal Fluency Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit Verbal Fluency Test is a digitized replica of the classic F-A-S task (Spreen &amp; Benton, 1977). This task will allow to know the user's verbal fluency, i.e. the ability to evoke valid and distinct exemplars of a particular category. This task requires a device with a microphone and permissions to use it."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_191_icon_xTzN2W"
+            }
+        },
+        "estimatedTime": 120,
+        "tasks": [
+            "VERBAL_FLUENCY"
+        ]
+    },
+    {
+        "key": "ACE_DETECTOR_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Ace Detector Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit Ace Detector Test is composed of a set of four CogniFit tasks that have been modified to be shorter and more demanding: Tapping Test (Halstead, 1947), Visual Search Test (Treisman &amp; Gelade, 1980), Selective Attention Test (Brickenkamp, 1962), Sustained Attention to Response Test (Robertson et al., 1997). The purpose of this task is to quickly identify the most cognitively sharp and active elite players, particularly in bench sports environments."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_185_icon_F9MVXp"
+            }
+        },
+        "estimatedTime": 120,
+        "tasks": [
+            "ACE_DETECTOR"
+        ]
+    },
+    {
+        "key": "IQBE_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "IQbe Test"
+            },
+            "descriptions": {
+                "en": "CogniFit's IQbe test is based on the Raven's Standard Progressive Matrices test (RSPM; Raven, 1936; Raven, 1938). This task assesses abstract reasoning in a manipulative manner in a 3D environment and provides an estimate of the manipulative-executive intelligence quotient (IQ). This score is validated for men and women between 18 and 55 years of age."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_183_icon_pLjd5X"
+            }
+        },
+        "estimatedTime": 930,
+        "tasks": [
+            "IQBE"
+        ]
+    },
+    {
+        "key": "VISUAL_ORGANIZATION_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Visual Organization Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit Visual Organization Test is based on Hooper's classic task of the same name (VOT; Hooper, 1983; Merten, 2004). This task is specifically aimed at measuring the user's visual organization and visual perception."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_181_icon_HtPOsa"
+            }
+        },
+        "estimatedTime": 90,
+        "tasks": [
+            "VISUAL_ORGANIZATION"
+        ]
+    },
+    {
+        "key": "SUSTAINED_ATTENTION_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Sustained Attention to Response Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit Sustained Attention Response Test is based on the classic task of the same name (SART; Robertson et al., 1977). This task is specifically aimed at measuring the user's sustained attention."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_180_icon_xfY7jA"
+            }
+        },
+        "estimatedTime": 230,
+        "tasks": [
+            "SUSTAINED_ATTENTION"
+        ]
+    },
+    {
+        "key": "SELECTIVE_ATTENTION_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Selective Attention Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit Selective Attention Test is based on the classic d2 Test (Brickenkamp, 1962). This task is specifically aimed at measuring the user's selective attention."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_179_icon_qEuBMx"
+            }
+        },
+        "estimatedTime": 210,
+        "tasks": [
+            "SELECTIVE_ATTENTION"
+        ]
+    },
+    {
+        "key": "CIRCLES_IN_CORNERS_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Stop-Signal Test"
+            },
+            "descriptions": {
+                "en": "The Inattention Test FOCU-SHIF is based on the classic Conners (CPT) test. Concentration is very important ability in this task. For the proper administration of the test, you must be in a quiet environment where the subject can keep their attention on the stimuli on the computer. This task helps to evaluate behavior alterations like restlessness or impulsiveness, anxiety, as well as others."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_176_icon_zm2liz"
+            }
+        },
+        "estimatedTime": 75,
+        "tasks": [
+            "CIRCLES_IN_CORNERS"
+        ]
+    },
+    {
+        "key": "VERBAL_DESCRIPTION_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Verbal Description Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit Verbal Description Test is based on the cookie theft image description task from the Boston Diagnostic Aphasia Examination (BDAE; Goodglass &amp; Kaplan, 1972). To complete this activity it will be necessary to pay visual attention to all the things that happen or are shown in the image, understand them and name them out loud."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_195_icon_f4Uk3N"
+            }
+        },
+        "estimatedTime": 120,
+        "tasks": [
+            "VERBAL_DESCRIPTION"
+        ]
+    },
+    {
+        "key": "ERIKSEN_FLANKER_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Eriksen's Flanker Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit's Eriksen's Flanker Test is a digitized replica of the task of the same name (Eriksen and Eriksen, 1974). This task seeks to measure how much interference is generated by the presentation of adjacent incongruent and irrelevant visual information. The difference in reaction time between incongruent and congruent trials responded to correctly is what is known as the Flankers Effect."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_148_icon_Uh7O59"
+            }
+        },
+        "estimatedTime": 125,
+        "tasks": [
+            "ERIKSEN_FLANKER"
+        ]
+    },
+    {
+        "key": "TRAIL_MAKING_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Trail Making Test (TMT)"
+            },
+            "descriptions": {
+                "en": "The CogniFit's Trail Making Test (TMT) is a digitized replica of the task of the same name (Reitan, 1955; Reitan, 1958). This task tests processing speed, shifting, the ability to make an effective visual scan, as well as other underlying executive functions."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_147_icon_VBwSVi"
+            }
+        },
+        "estimatedTime": 145,
+        "tasks": [
+            "TRAIL_MAKING"
+        ]
+    },
+    {
+        "key": "SIMON_TASK_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Simon Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit's Simon Test is a digitized replica of the task of the same name (Simon and Wolf, 1963). The performance of the task will allow identifying the difference between the reaction time between incongruent and congruent trials that have been answered correctly, which is known as the Simon Effect. This allows us to identify how much interference is produced in the user when spatial information (word position) conflicts with semantic information (word meaning)."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_146_icon_UO5wXZ"
+            }
+        },
+        "estimatedTime": 125,
+        "tasks": [
+            "SIMON_TASK"
+        ]
+    },
+    {
+        "key": "INHIBITION_OF_RETURN_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Inhibition of Return Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit inhibition of return (IOR) test is a digitized replica of the homonymous task (Posner &amp; Cohen, 1984). This task allows the assessment of the phenomenon known as \"inhibition of return\", which consists of people responding more slowly to stimuli located in the position where at least 300 milliseconds before a task-irrelevant stimulus was shown."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_151_icon_rlU4B1"
+            }
+        },
+        "estimatedTime": 140,
+        "tasks": [
+            "INHIBITION_OF_RETURN"
+        ]
+    },
+    {
+        "key": "TOWER_OF_HANOI_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Tower of Hanoi Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit's Tower of Hanoi Test (TOH) is a digitized replica of the task of the same name (Hinz, 1989). This task seeks to measure high-order cognitive problem solving and learning of complex cognitive procedures, providing information about the cognitive abilities mainly related to executive functions such as planning, visual imagery, abstract thinking, working memory and self-monitoring."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_150_icon_9jmNhM"
+            }
+        },
+        "estimatedTime": 90,
+        "tasks": [
+            "TOWER_OF_HANOI"
+        ]
+    },
+    {
+        "key": "DEARY_LIEWALD_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Deary-Liewald Test"
+            },
+            "descriptions": {
+                "en": "The Deary-Liewald CogniFit Test is a digitized replica of the Deary-Liewald task (Deary et al., 2010). The performance of the task will allow measuring the user's reaction time in simple situations (a single button response) and in more complex situations (four alternative responses). The difference in accuracy and reaction time between the two conditions allows isolating the \"choice effect\"."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_149_icon_QWLn2Z"
+            }
+        },
+        "estimatedTime": 230,
+        "tasks": [
+            "DEARY_LIEWALD"
+        ]
+    },
+    {
+        "key": "VISUAL_EPISODIC_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Visual Episodic Memory Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit Visual Episodic Memory Test is a version of the Memtrax memory assessment task (Ashford, 2005). This task seeks to measure episodic memory through items of a visual nature, identifying only whether the displayed image has been previously displayed or not."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_153_icon_xvFJVv"
+            }
+        },
+        "estimatedTime": 105,
+        "tasks": [
+            "VISUAL_EPISODIC"
+        ]
+    },
+    {
+        "key": "PROGRESSIVE_MATRICES_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Progressive Matrices Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit Progressive Matrices Test (PM) is based on the Raven's Standard Progressive Matrices Test (RSPM; Raven, 1936; Raven, 1938). This task allows for the assessment of abstract reasoning, which is an elementary component of intelligence."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_155_icon_UuBts2"
+            }
+        },
+        "estimatedTime": 150,
+        "tasks": [
+            "PROGRESSIVE_MATRICES"
+        ]
+    },
+    {
+        "key": "LETTERS_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Visual Search Test"
+            },
+            "descriptions": {
+                "en": "The Exploration Test SCAVI-REST was inspired by the Hooper Visual Organization Task (VOT) test by Hooper (1983). This cognitive assessment is responsible for measuring visual scanning and response time in order to find a stimulus that is surrounded by other, less important stimuli. Initially,  it requires an investigation of the context on a general level, in order to later perform a more specific scan. In this case it is looking for the main letter. The first exploration, the general one, anticipates the external stimuli that are around, so that the specific exploration can be more effective."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_175_icon_OAkjlx"
+            }
+        },
+        "estimatedTime": 60,
+        "tasks": [
+            "LETTERS"
+        ]
+    },
+    {
+        "key": "FACE_MEMORY_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Face Working Memory Span Test"
+            },
+            "descriptions": {
+                "en": "Face Working Memory Span Test is a version of the Corsi Cubes Test (Corsi, 1972; Kessels et al., 2000; Wechsler, 1945) to which visual information (faces) and verbal information (Names). The objective of this task is to assess the span of working memory using stimuli similar to those that people handle in their daily lives."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_199_icon_ngpGXv"
+            }
+        },
+        "estimatedTime": 180,
+        "tasks": [
+            "FACE_MEMORY"
+        ]
+    },
+    {
+        "key": "FLEXIBILITY_TEST_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Cognitive Flexibility Test"
+            },
+            "descriptions": {
+                "en": "The Cognitive Flexibility Test is made up of three different phases, inspired by classic tests (Basner et al., 2011; Berg, 1948; Greenberg, 1991; Reitan, 1955; Reitan, 1958; Stanford &amp; Turner, 1995) that require different inputs by the user. The objective of this task is to assess the user's cognitive flexibility by identifying their ability to adapt to the changes in instructions required in each phase."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_202_icon_VK6268"
+            }
+        },
+        "estimatedTime": 180,
+        "tasks": [
+            "FLEXIBILITY_TEST"
+        ]
+    },
+    {
+        "key": "ERIKSEN_FLANKER_SIMPLIFIED_TASK_ASSESSMENT",
+        "skills": [],
+        "assets": {
+            "titles": {
+                "en": "Simplified Eriksen's Flanker Test"
+            },
+            "descriptions": {
+                "en": "The CogniFit's Simplified Eriksen's Flanker Test is a shorter digitized replica of the task of the same name (Eriksen and Eriksen, 1974). This task seeks to measure how much interference is generated by the presentation of adjacent incongruent and irrelevant visual information, but avoiding the neutral trials. The difference in reaction time between incongruent and congruent trials responded to correctly is what is known as the Flankers Effect."
+            },
+            "images": {
+                "scareIconZodiac": "https://s3.amazonaws.com/dynamicimages.cognifit.com/storage/cognifit/assessment/prod_204_icon_HYbl0m"
+            }
+        },
+        "estimatedTime": 125,
+        "tasks": [
+            "ERIKSEN_FLANKER_SIMPLIFIED"
+        ]
+    }
+]
+

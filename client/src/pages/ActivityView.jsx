@@ -59,6 +59,7 @@ export const ActivityView = () => {
                         }
                         if (cognifitSdkResponse.isSessionAborted()) {
                             console.log('session aborted');
+                            navigate('/cognitive-training');
       
                         }
                         if (cognifitSdkResponse.isErrorLogin()) {

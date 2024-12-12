@@ -131,21 +131,7 @@ export default {
         'cta-mobile': '9.375rem',
         'button-padding':'1.438rem',
       },
-      screens: {
-        'smlg': { 'max': '1199px' },
-        'extra': { 'min': '1600px', 'max': '1919px' },
-        'laptop': { 'min': '1200px', 'max': '1599px' },
-        'lg': { 'min': '992px', 'max': '1199px' },
-        'md': { 'min': '768px', 'max': '991px' },
-        'sm': { 'max': '767px' },
-        'large-mobile': { 'max': '575px' },
-        'small-mobile': { 'max': '479px' },
-        'mdd': { 'min': '768px' },
-        'lgg': { 'min': '992px' },
-        'xl': { 'min': '1200px' },
-        '2xl': { 'min': '1600px' },
-        'smm': { 'min': '320px' },
-      },  
+      
     },
   },
 }

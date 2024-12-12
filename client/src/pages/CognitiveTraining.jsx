@@ -5,14 +5,13 @@ import { useEffect, useState } from "react";
 import Slider from 'react-slick';
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import { allTrainings,allGames } from "../data";
+import { allTrainings,allGames,skillToGame,skills } from "../data";
+
 
 // Custom Previous Arrow Component
 const PrevArrow = ({ onClick }) => (
-  <div
-    className="absolute top-1/2 left-0 transform z-10 -translate-y-1/2 w-10 h-10 flex items-center justify-center bg-[#6f42c1] text-white rounded-full shadow-md cursor-pointer hover:bg-[#845ef7] hover:scale-110 transition duration-300"
-    onClick={onClick}
-  >
+  <div className="absolute top-1/2 left-0 transform z-10 -translate-y-1/2 w-10 h-10 flex items-center justify-center bg-[#6f42c1] text-white rounded-full shadow-md cursor-pointer hover:bg-[#845ef7] hover:scale-110 transition duration-300"
+    onClick={onClick}>
     &#8592;
   </div>
 );
@@ -30,12 +29,13 @@ const NextArrow = ({ onClick }) => (
 export const CognitiveTraining = () => {
   const navigate = useNavigate();
   const url = `${import.meta.env.VITE_BASE_URL}/api/games`;
-  const [games, setGames] = useState([]);
+  const [showAllGames, setShowAllGames] = useState(false);
   const [training,setTraining] = useState([]);
+  const gamesToShow = showAllGames ? allGames : allGames.slice(0, 6);
 
   useEffect(() => {
     setTraining(allTrainings);
-    setGames(allGames);
+    
   }, []);
 
   const settings = {
@@ -81,32 +81,14 @@ export const CognitiveTraining = () => {
   };
 
   return (
-    <div className=" mx-auto p-5 bg-gray-100 rounded-lg shadow-lg">
-      <h2 className="text-center text-2xl font-bold text-primary mb-6">
-        Explore Cognitive Training Games
-      </h2>
-      <Slider {...settings}>
-        {games.map((game) => (
-          <div key={game.key} className="px-2">
-            <div className=" rounded-lg shadow-md p-4 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
-              <CardComponent
-                title={game.assets.titles.en}
-                category="Game"
-                imageUrl={game.assets.images.icon}
-                buttonDisplay={true}
-                navigateTo={`/activity/play?type=GAME&key=${game.key}`}
-              />
-            </div>
-          </div>
-        ))}
-      </Slider>
-      <h2 className="text-center text-2xl font-bold text-primary mb-6 mt-8">
+    <div className=" mx-auto  p-5 bg-gray-100 rounded-lg ">
+      <h2 className=" text-4xl font-bold text-primary my-16">
         Explore Cognitive Training Activities
       </h2>
       <Slider {...settings}>
         {training.map((training) => (
           <div key={training.key} className="px-2">
-            <div className=" rounded-lg shadow-md p-4 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+            <div className=" rounded-lg  transition-transform duration-300 hover:scale-105 hover:shadow-xl">
               <CardComponent
                 title={training.assets.titles.en}
                 category="Training"
@@ -118,6 +100,58 @@ export const CognitiveTraining = () => {
           </div>
         ))}
       </Slider>
+      <h2 className=" text-4xl font-bold text-primary my-16">
+        Explore Cognitive Training Games
+      </h2>
+      <div className="grid grid-cols-6 gap-4 mx-auto">
+        {gamesToShow.map((game) => (
+          <div key={game.key} className="px-2">
+            <div className=" rounded-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+              <CardComponent
+                title={game.assets.titles.en}
+                category="Game"
+                imageUrl={game.assets.images.icon}
+                buttonDisplay={true}
+                navigateTo={`/activity/play?type=GAME&key=${game.key}`}
+              />
+            </div>
+          </div>
+        ))}
+        
+      </div> 
+      <div className="text-center mt-6">
+          <button
+            className="px-4 py-2 bg-gray-100 text-gray-600 rounded-lg hover:bg-gray-200 transition-colors"
+            onClick={() => setShowAllGames(!showAllGames)}
+          >
+            {showAllGames ? "Show Less" : "Show More"}
+          </button>
+        </div>
+        {skills.map((skill) => (
+  <div key={skill} className="my-16">
+    <h2 className="text-4xl font-bold text-primary my-10">
+      {skill.replaceAll('_', ' ')} 
+    </h2>
+    <div className="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+      {allGames
+        .filter((game) => skillToGame[skill]?.includes(game.key))
+        .map((game) => (
+          <div key={game.key} className="">
+            <div className="rounded-lg transition-transform duration-300 hover:scale-105">
+              <CardComponent
+                title={game.assets.titles.en}
+                category="Game"
+                imageUrl={game.assets.images.icon}
+                buttonDisplay={true}
+                navigateTo={`/activity/play?type=GAME&key=${game.key}`}
+              />
+            </div>
+          </div>
+        ))}
+    </div>
+  </div>
+))}
+
     </div>
   );
 };

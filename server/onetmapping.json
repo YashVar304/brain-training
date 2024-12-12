@@ -1,0 +1,77 @@
+{
+    "Attentiveness": {
+        "Selective Attention": ["Focused Attention","Divided Attention"],
+        "Time Sharing": "Shifting"
+    },
+    "Idea Generation and Reasoning Abilities": {
+        "Category Flexibility": "Updating",
+        "Deductive Reasoning": "Planning",
+        "Fluency of Ideas": "Naming",
+        "Inductive Reasoning": "Contextual Memory",
+        "Information Ordering": "Planning",
+        "Originality": "Naming",
+        "Problem Sensitivity": "Recognition"
+    },
+    "Memory": {
+        "Memorization": ["Short-term Memory", "Working Memory"]
+    },
+    "Perceptual Abilities": {
+        "Flexibility of Closure": "Visual Perception",
+        "Perceptual Speed": "Processing Speed",
+        "Speed of Closure": "Visual Perception"
+    },
+    "Quantitative Abilities": {
+        "Mathematical Reasoning": "Planning",
+        "Number Facility": "Working Memory"
+    },
+    "Spatial Abilities": {
+        "Spatial Orientation": "Spatial Perception",
+        "Visualization": "Visual Short-term Memory"
+    },
+    "Verbal Abilities": {
+        "Oral Comprehension": "Auditory Perception",
+        "Oral Expression": "Naming",
+        "Written Comprehension": "Visual Perception",
+        "Written Expression": "Naming"
+    },
+   
+    "Flexibility, Balance, and Coordination": {
+        "Dynamic Flexibility": "Hand-eye Coordination",
+        "Extent Flexibility": "Hand-eye Coordination",
+        "Gross Body Coordination": "Hand-eye Coordination",
+        "Gross Body Equilibrium": "Hand-eye Coordination"
+    },
+    
+    "Psychomotor Abilities": {
+        "Control Precision": "Hand-eye Coordination",
+        "Multilimb Coordination": "Hand-eye Coordination",
+        "Rate Control": "Estimation",
+        "Response Orientation": "Response Time"
+    },
+    "Fine Manipulative Abilities": {
+        "Arm-Hand Steadiness": "Hand-eye Coordination",
+        "Finger Dexterity": "Hand-eye Coordination",
+        "Manual Dexterity": "Hand-eye Coordination"
+    },
+    "Reaction Time and Speed Abilities": {
+        "Reaction Time": "Response Time",
+        "Speed of Limb Movement": "Processing Speed",
+        "Wrist-Finger Speed": "Processing Speed"
+    },
+    "Sensory Abilities": {
+        "Auditory Attention": "Auditory Perception",
+        "Hearing Sensitivity": "Auditory Perception",
+        "Sound Localization": "Auditory Perception",
+        "Speech Clarity": "Naming",
+        "Speech Recognition": "Auditory Perception"
+    },
+    "Visual Abilities": {
+        "Depth Perception": "Spatial Perception",
+        "Far Vision": "Visual Perception",
+        "Glare Sensitivity": "Visual Perception",
+        "Near Vision": "Visual Perception",
+        "Night Vision": "Visual Perception",
+        "Peripheral Vision": "Width of Field of View",
+        "Visual Color Discrimination": "Visual Perception"
+    }
+}

@@ -10,7 +10,6 @@ export const HomePage = () => {
             method:'GET'
         })
         const data = await response.json();
-        console.log(data);
     }
     return (
         <div>

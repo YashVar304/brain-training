@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useAppDispatch, useAppSelector } from '../store/hooks';
-import { fetchTrainingData } from '../store/slices/trainingSlice';
+import { fetchTrainingData, fetchAssessmentScores } from '../store/slices/trainingSlice';
 import { remarkRanges } from '../utils/cognitiveRemarks';
 import { SkillScoreCard } from '../components/SkillCard';
 import { allSkills } from '../data';
@@ -39,7 +39,14 @@ export const ResultsView = () => {
 
 
   useEffect(() => {
-    dispatch(fetchTrainingData());
+      const handlePromises = async () => {
+                await Promise.all([
+                dispatch(fetchAssessmentScores(4)),
+                dispatch(fetchTrainingData())
+            ]);
+      }
+      handlePromises();
+
   }, [dispatch]);
 
   if (isLoading) return <div>Loading...</div>;

@@ -37,7 +37,7 @@ export const ActivityView = () => {
                 {
                     sandbox: false,
                     appType: 'web',                 // 'web' or 'app'.
-                    theme: 'light',                 // 'light' or 'dark'.
+                    theme: 'dark',                 // 'light' or 'dark'.
                     showResults: true,
                     customCss: '',                  // Url to custom css file.
                     screensNotToShow: [],           // List of screens not to show after the session.
@@ -90,12 +90,8 @@ export const ActivityView = () => {
 
     const handleSessionComplete = async () => {
         try {
-            await dispatch(setAssessed(true));
+            dispatch(setAssessed(true));
             // Fetch both assessment scores and training data
-            await Promise.all([
-                dispatch(fetchAssessmentScores()),
-                dispatch(fetchTrainingData())
-            ]);
             navigate('/activity/session/results');
         } catch (error) {
             console.error('Error updating assessment status:', error);

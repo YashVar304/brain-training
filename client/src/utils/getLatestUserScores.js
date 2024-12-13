@@ -1,4 +1,3 @@
-
 export async function getHistoryTrainingResults() {
     try {
         const response = await fetch(`${import.meta.env.VITE_BASE_URL}/api/auth/all-scores`, {
@@ -23,16 +22,26 @@ export async function getHistoryGamesResults() {
     }
 }
 
-export async function getAssessmentScores() {
+export async function getAssessmentScores(sessionId) {
     try {
         const response = await fetch(`${import.meta.env.VITE_BASE_URL}/api/auth/assessment-scores-and-url`, {
-            method: 'GET'
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ session_id: sessionId })
         });
+        
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        
         const data = await response.json();
-        console.log(data);
+        console.log('Assessment scores response:', data);
         return data;
     } catch (error) {
-        console.error('Error fetching games results:', error);
+        console.error('Error fetching assessment scores:', error);
+        throw error; 
     }
 }
 

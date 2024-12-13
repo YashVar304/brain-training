@@ -77,7 +77,7 @@ app.post('/api/auth/assessment-scores-and-url', async (req, res) => {
   const { session_id } = req.body;
   try {
     const response = await getAssessmentScoresAndUrl(session_id);
-    return response;
+    return res.json(response);
   }
   catch (err) {
     return res.status(403);

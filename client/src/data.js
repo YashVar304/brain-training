@@ -1349,7 +1349,7 @@ export const allGames=[
         }
     }
   ]
-  export const allAssessments = [
+export const allAssessments = [
     {
       key: "GENERAL_ASSESSMENT",
       skills: [
@@ -1812,7 +1812,7 @@ export const allGames=[
     },
   ];
 
-  export const allTrainings = [
+export const allTrainings = [
     {
       key: "NORMAL",
       name: "Personalized Training",
@@ -3111,7 +3111,7 @@ export const singleTaskAssessments=[
     }
 ]
 
-  export const skillToGame = {
+export const skillToGame = {
     "ESTIMATION" : [
       'ANT_ESCAPE',    
       'BREAKOUT',
@@ -3356,7 +3356,7 @@ export const singleTaskAssessments=[
     "NAMING": [ 'MARBLE_RACE', 'NAME_ME', 'WORDS_BIRDS', 'WORD_QUEST' ],
     "WIDTH_FIELD_VIEW": [ 'TWIST_IT', 'WORD_QUEST' ]
   };
-  export const skills = [
+export const skills = [
     "PLANNING",
     "SPATIAL_PERCEPTION",
     "UPDATING",

@@ -2,23 +2,45 @@ import { useState } from 'react';
 import { allGames,allTrainings } from '../data';
 import CardComponent from './CardComponent';
 import { useNavigate } from 'react-router-dom';
-
+import { data } from '../onet';
+import { abilitiesToSkills} from '../data';
+import { useEffect } from 'react';
 export default function SkillAssessment() {
     const navigate = useNavigate();
     const trainingToShow = allTrainings.slice(0, 6); // Show only 6 by default
     const gamesToShow = allGames.slice(0, 6); // Show only 6 by default
-
+    const cognitiveSkills = new Set();
+    const [trainingSuggested, setTrainingSuggested] = useState([]);
+    useEffect(() => {
+        const onetToCognifit = () => {
+            data[0].abilities.element.forEach((element) =>
+                cognitiveSkills.add(abilitiesToSkills[element.name])
+            );
+        };
+    
+        const suggestedTraining = () => {
+            const suggested = allTrainings.filter((training) =>
+                Array.from(cognitiveSkills).every((skill) => training.skills.includes(skill))
+            );
+            setTrainingSuggested(suggested);
+        };
+    
+        onetToCognifit();
+        suggestedTraining();
+    }, []);
+    
+    
     return (
-        <div className="min-h-screen bg-gray-50 p-8">
+        <div className="min-h-screen bg-gray-50 text-white p-8 bg-[#16181E] bg-[url('/main-banner-bg.png')] ">
             <div className="mx-auto max-w-4xl">
                 {/* Header */}
                 <div className="text-center mb-12">
-                    <h1 className="text-3xl font-bold text-gray-900 mb-2">Skills Assessment</h1>
+                    <h1 className="text-3xl font-bold  mb-2">Skills Assessment</h1>
                     <p className="text-gray-600">Let's evaluate your skills and competencies</p>
                 </div>
 
                 {/* Assessment Progress */}
-                <div className="bg-white rounded-lg shadow-sm p-6 mb-6">
+                <div className=" rounded-lg shadow-sm p-6 mb-6">
                     <h2 className="text-lg font-semibold text-gray-900 mb-6">Your Assessment Progress</h2>
                     <div className="grid grid-cols-3 md:grid-cols-1 gap-6">
                         {/* Technical Skills */}
@@ -53,11 +75,30 @@ export default function SkillAssessment() {
                         </div>
                     </div>
                 </div>
-
+                {/*Sugested Training */}
+                <div className=" rounded-lg shadow-sm p-6 mb-6">
+                    <h2 className="text-lg font-semibold text-gray-900 mb-6">Suggested Training</h2>
+                    <div className="space-y-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 items-center justify-center ">
+                      {trainingSuggested.map((training) => (
+                          <div key={training.key} className="px-2">
+                              <div className="rounded-lg transition-transform duration-300 hover:scale-105 ">
+                                  <CardComponent
+                                      title={training.assets.titles.en}
+                                      category="Training"
+                                      imageUrl={training.assets.images.scareIconZodiac}
+                                      buttonDisplay={true}
+                                      navigateTo={`/activity/play?type=TRAINING&key=${training.key}`}
+                                  />
+                              </div>
+                          </div>
+                      ))}
+                    </div>
+                   
+                </div>
                 {/* Available Assessments */}
-                <div className="bg-white rounded-lg shadow-sm p-6 mb-6">
+                <div className=" rounded-lg shadow-sm p-6 mb-6">
                     <h2 className="text-lg font-semibold text-gray-900 mb-6">Available Assessments</h2>
-                    <div className=" grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div className=" grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                         {gamesToShow.map((game) => (
                             <div key={game.key} className="px-2">
                                 <div className="rounded-lg shadow-md p-4 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
@@ -82,15 +123,15 @@ export default function SkillAssessment() {
                         </button>
                     </div>
                 </div>
-                <div className="bg-white rounded-lg shadow-sm p-6 mb-6">
+                <div className=" rounded-lg shadow-sm p-6 mb-6">
                     <h2 className="text-lg font-semibold text-gray-900 mb-6">Available Trainings</h2>
-                    <div className="space-y-4 grid grid-cols-3 gap-4">
+                    <div className="space-y-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                         {trainingToShow.map((training) => (
                             <div key={training.key} className="px-2">
                                 <div className="rounded-lg shadow-md p-4 transition-transform duration-300 hover:scale-105 hover:shadow-xl">
                                     <CardComponent
                                         title={training.assets.titles.en}
-                                        category="Game"
+                                        category="Training"
                                         imageUrl={training.assets.images.scareIconZodiac}
                                         buttonDisplay={true}
                                         navigateTo={`/activity/play?type=TRAINING&key=${training.key}`}
@@ -111,7 +152,7 @@ export default function SkillAssessment() {
                 </div>
 
                 {/* Skills Matrix */}
-                <div className="bg-white rounded-lg shadow-sm p-6 mb-6">
+                <div className=" rounded-lg shadow-sm p-6 mb-6">
                     <h2 className="text-lg font-semibold text-gray-900 mb-6">Skills Matrix</h2>
                     <div className="space-y-6">
                         {/* Problem Solving */}

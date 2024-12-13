@@ -3,6 +3,7 @@ import CareerPath from "../components/CarrerPath";
 import Progress from "../components/Progress";
 import SkillAssessment from "../components/SkillAssessment";
 import Training from "../components/Training";
+
 export const HomePage = () => {
     const navigate = useNavigate();
     async function fetchData() {

@@ -16,7 +16,25 @@ async function getGamesScoresOnly() {
     "client_secret":process.env.CLIENT_SECRET,
     "user_token":process.env.USER_TOKEN
   })
-  console.log(process.env.CLIENT_ID, process.env.CLIENT_SECRET, process.env.USER_TOKEN);
   return response.data;
 }
-module.exports = { getAllScoresAndSkills,getGamesScoresOnly};
+
+async function getAssessmentScoresAndUrl(sessionId){
+  const valuesResponse = await axios.post('https://api.cognifit.com/user-info/get-assessment-values', {
+    "client_id":process.env.CLIENT_ID,
+    "client_secret":process.env.CLIENT_SECRET,
+    "user_token": process.env.USER_TOKEN,
+    "session_id":sessionId
+  })
+  const urlResponse = await axios.post('https://api.cognifit.com/user-info/get-assessment-report-url', {
+    "client_id":process.env.CLIENT_ID,
+    "client_secret":process.env.CLIENT_SECRET,
+    "user_token": process.env.USER_TOKEN,
+    "session_id":sessionId
+  })
+  return {
+    values: valuesResponse.data,
+    url:urlResponse.data
+  };
+}
+module.exports = { getAllScoresAndSkills,getGamesScoresOnly, getAssessmentScoresAndUrl};

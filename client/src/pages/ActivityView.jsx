@@ -5,7 +5,6 @@ import { CognifitSdkConfig } from '@cognifit/launcher-js-sdk/lib/lib/cognifit.sd
 import { useEffect, useState } from "react";
 import { useAppDispatch } from '../store/hooks';
 import { setAssessed } from '../store/slices/userSlice';
-import { fetchAssessmentScores, fetchTrainingData } from '../store/slices/trainingSlice';
   const url = `${import.meta.env.VITE_BASE_URL}/api/auth/authenticate`;
 export const ActivityView = () => {
     const navigate = useNavigate();
@@ -90,6 +89,8 @@ export const ActivityView = () => {
 
     const handleSessionComplete = async () => {
         try {
+            
+            await dispatch(setAssessed(true));
             dispatch(setAssessed(true));
             // Fetch both assessment scores and training data
             navigate('/activity/session/results');

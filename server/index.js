@@ -56,6 +56,14 @@ app.get('/api/training',async(req,res)=>{
     return res.status(403);
   }
 })
+app.get('/api/auth/all-scores',async(req,res)=>{
+  const allHistoricalScores = await getHistoricalSkills();
+  if(allHistoricalScores){
+    return res.status(200).json({allHistoricalScores:allHistoricalScores});
+  } else {
+    return res.status(403);
+  }
+})
 
 app.post('/daily-action', async (req, res) => {
   try {

@@ -5,7 +5,7 @@ const userSlice = createSlice({
   initialState: {
     currentUser: null,
     isAuthenticated: false,
-    isAssessed: false,
+    isAssessed: true,
   },
   reducers: {
     setUser: (state, action) => {

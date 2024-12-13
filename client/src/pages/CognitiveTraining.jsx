@@ -81,8 +81,8 @@ export const CognitiveTraining = () => {
   };
 
   return (
-    <div className=" mx-auto  p-5 bg-gray-100 rounded-lg ">
-      <h2 className=" text-4xl font-bold text-primary my-16">
+    <div className=" mx-auto  p-5 bg-gray-100 rounded-lg bg-[#16181E] bg-[url('/main-banner-bg.png')]">
+      <h2 className=" text-4xl font-bold text-white my-16">
         Explore Cognitive Training Activities
       </h2>
       <Slider {...settings}>
@@ -100,10 +100,10 @@ export const CognitiveTraining = () => {
           </div>
         ))}
       </Slider>
-      <h2 className=" text-4xl font-bold text-primary my-16">
+      <h2 className=" text-4xl font-bold text-white my-16">
         Explore Cognitive Training Games
       </h2>
-      <div className="grid grid-cols-6 gap-4 mx-auto">
+      <div className="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 ">
         {gamesToShow.map((game) => (
           <div key={game.key} className="px-2">
             <div className=" rounded-lg transition-transform duration-300 hover:scale-105 hover:shadow-xl">
@@ -129,7 +129,7 @@ export const CognitiveTraining = () => {
         </div>
         {skills.map((skill) => (
   <div key={skill} className="my-16">
-    <h2 className="text-4xl font-bold text-primary my-10">
+    <h2 className="text-4xl font-bold text-white my-16">
       {skill.replaceAll('_', ' ')} 
     </h2>
     <div className="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">

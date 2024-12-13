@@ -17,7 +17,7 @@ export const AnimatedLockIcon=() => {
                 repeatDelay: 1
             }}
         >
-            <LockIcon sx={{ fontSize: 24, color: '#9333ea' }} />
+            <LockIcon sx={{ fontSize: 24, color: '#FABC3F' }} />
         </motion.div>
     );
 };

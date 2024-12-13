@@ -2,7 +2,6 @@ const express = require('express');
 const cors = require('cors')
 const {getAccessTokenFromCognifit} = require('./getAccessToken');
 const {getGamesScoresOnly, getAllScoresAndSkills, getAssessmentScoresAndUrl} = require('./getScores');
-const {fetchGame,fetchTraining} = require('./fetchGame');
 const app = express();
 app.use(express.json());
 const port = process.env.PORT || 4400;

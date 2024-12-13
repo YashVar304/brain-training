@@ -1,7 +1,7 @@
 const express = require('express');
 const cors = require('cors')
 const {getAccessTokenFromCognifit} = require('./getAccessToken');
-const {getGamesScoresOnly, getAllScoresAndSkills} = require('./getScores');
+const {getGamesScoresOnly, getAllScoresAndSkills, getAssessmentScoresAndUrl} = require('./getScores');
 const {fetchGame,fetchTraining} = require('./fetchGame');
 const app = express();
 app.use(express.json());
@@ -74,6 +74,16 @@ app.post('/daily-action', async (req, res) => {
   }
 })
 
+app.post('/api/auth/assessment-scores-and-url', async (req, res) => {
+  const { session_id } = req.body;
+  try {
+    const response = await getAssessmentScoresAndUrl(session_id);
+    return response;
+  }
+  catch (err) {
+    return res.status(403);
+  }
+})
 app.listen(port, () => {
     console.log(`Server is running on port ${port}`);
 })

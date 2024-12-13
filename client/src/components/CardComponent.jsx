@@ -6,7 +6,7 @@ const CardComponent = ({ title, category, imageUrl,navigateTo }) => {
     const navigate = useNavigate();
   return (
     <div
-      className="relative z-[1] cursor-pointer flex h-52 w-52 items-end rounded-big bg-contain bg-no-repeat p-4 hover:border-[1px] hover:border-heading hover:border-opacity-70"
+      className="relative z-[1] cursor-pointer flex h-52 w-52 items-end rounded-big bg-contain bg-no-repeat p-4 hover:border-[1px] border-heading border-[1px] hover:border-heading border-opacity-70 hover:border-opacity-100"
       style={{ backgroundImage: `url('${imageUrl}')` }}
       onClick={()=>navigate(navigateTo)}
     >

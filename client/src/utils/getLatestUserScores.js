@@ -23,4 +23,16 @@ export async function getHistoryGamesResults() {
     }
 }
 
+export async function getAssessmentScores() {
+    try {
+        const response = await fetch(`${import.meta.env.VITE_BASE_URL}/api/auth/assessment-scores-and-url`, {
+            method: 'GET'
+        });
+        const data = await response.json();
+        console.log(data);
+        return data;
+    } catch (error) {
+        console.error('Error fetching games results:', error);
+    }
+}
 

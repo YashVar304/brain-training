@@ -1349,7 +1349,7 @@ export const allGames=[
         }
     }
   ]
-  export const allAssessments = [
+export const allAssessments = [
     {
       key: "GENERAL_ASSESSMENT",
       skills: [
@@ -1812,7 +1812,7 @@ export const allGames=[
     },
   ];
 
-  export const allTrainings = [
+export const allTrainings = [
     {
       key: "NORMAL",
       name: "Personalized Training",
@@ -3111,7 +3111,7 @@ export const singleTaskAssessments=[
     }
 ]
 
-  export const skillToGame = {
+export const skillToGame = {
     "ESTIMATION" : [
       'ANT_ESCAPE',    
       'BREAKOUT',
@@ -3356,7 +3356,7 @@ export const singleTaskAssessments=[
     "NAMING": [ 'MARBLE_RACE', 'NAME_ME', 'WORDS_BIRDS', 'WORD_QUEST' ],
     "WIDTH_FIELD_VIEW": [ 'TWIST_IT', 'WORD_QUEST' ]
   };
-  export const skills = [
+export const skills = [
     "PLANNING",
     "SPATIAL_PERCEPTION",
     "UPDATING",
@@ -3381,4 +3381,74 @@ export const singleTaskAssessments=[
     "ESTIMATION",
     "WIDTH_FIELD_VIEW",
   ];
+
+  export const abilitiesToSkills = {
+    
+        "Selective Attention": "FOCUS_ATTENTION",
+        "Time Sharing": "SHIFTING",
+        "Category Flexibility": "UPDATING",
+        "Deductive Reasoning": "PLANNING",
+        "Fluency of Ideas": "NAMING",
+        "Inductive Reasoning": "CONTEXTUALIZED_MEMORY",
+        "Information Ordering": "PLANNING",
+        "Originality": "NAMING",
+        "Problem Sensitivity": "RECOGNITION",
+        
+        "Memorization": ["SHORT_TERM_MEMORY", "WORKING_MEMORY"],
+    
+        "Flexibility of Closure": "VISUAL_PERCEPTION",
+        "Perceptual Speed": "PROCESSING_SPEED",
+        "Speed of Closure": "VISUAL_PERCEPTION",
+  
+   
+        "Mathematical Reasoning": "PLANNING",
+        "Number Facility": "WORKING_MEMORY",
+
+
+        "Spatial Orientation": "SPATIAL_PERCEPTION",
+        "Visualization": "SPATIAL_PERCEPTION",
+
+
+        "Oral Comprehension": "AUDITORY_PERCEPTION",
+        "Oral Expression": "NAMING",
+        "Written Comprehension": "VISUAL_PERCEPTION",
+        "Written Expression": "NAMING",
+
+   
+  
+        "Dynamic Flexibility": "HAND_EYE_COORDINATION",
+        "Extent Flexibility": "HAND_EYE_COORDINATION",
+        "Gross Body Coordination": "HAND_EYE_COORDINATION",
+        "Gross Body Equilibrium": "HAND_EYE_COORDINATION",
+
+
+        "Control Precision": "HAND_EYE_COORDINATION",
+        "Multilimb Coordination": "HAND_EYE_COORDINATION",
+        "Rate Control": "HAND_EYE_COORDINATION",
+        "Response Orientation": "RESPONSE_TIME",
+
+   
+        "Arm-Hand Steadiness": "HAND_EYE_COORDINATION",
+        "Finger Dexterity": "HAND_EYE_COORDINATION",
+        "Manual Dexterity": "HAND_EYE_COORDINATION",
+        "Reaction Time": "RESPONSE_TIME",
+        "Speed of Limb Movement": "PROCESSING_SPEED",
+        "Wrist-Finger Speed": "PROCESSING_SPEED",
+
+
+        "Auditory Attention": "AUDITORY_PERCEPTION",
+        "Hearing Sensitivity": "AUDITORY_PERCEPTION",
+        "Sound Localization": "AUDITORY_PERCEPTION",
+        "Speech Clarity": "NAMING",
+        "Speech Recognition": "AUDITORY_PERCEPTION",
+
+        "Depth Perception": "SPATIAL_PERCEPTION",
+        "Far Vision": "VISUAL_PERCEPTION",
+        "Glare Sensitivity": "VISUAL_PERCEPTION",
+        "Near Vision": "VISUAL_PERCEPTION",
+        "Night Vision": "VISUAL_PERCEPTION",
+        "Peripheral Vision": "WIDTH_FIELD_VIEW",
+        "Visual Color Discrimination": "VISUAL_PERCEPTION",
+
+}
 

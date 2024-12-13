@@ -1,6 +1,7 @@
-import { useState, useEffect } from 'react';
-import { remarkRanges, categoryDescriptions } from '../utils/cognitiveRemarks';
-import { getHistoryGamesResults, getHistoryTrainingResults } from '../utils/getLatestUserScores';
+import { useEffect, useState } from 'react';
+import { useAppDispatch, useAppSelector } from '../store/hooks';
+import { fetchTrainingData } from '../store/slices/trainingSlice';
+import { remarkRanges } from '../utils/cognitiveRemarks';
 import { SkillScoreCard } from '../components/SkillCard';
 import { allSkills } from '../data';
 import { 
@@ -30,159 +31,144 @@ ChartJS.register(
 );
 
 export const ResultsView = () => {
+  const dispatch = useAppDispatch();
+  const { data: trainingData, isLoading, error } = useAppSelector((state) => state.training);
   const [selectedTab, setSelectedTab] = useState(0);
-    const [selectedSkill, setSelectedSkill] = useState('AUDITORY_PERCEPTION');
-    const [selectedTask, setSelectedTask] = useState('MEMORY_SPAN');
-    const [gamesData, setGamesData] = useState(null);
-    const [trainingData, setTrainingData] = useState(null);
-    console.log(trainingData);
-    const [isLoading, setIsLoading] = useState(true);
-    const [error, setError] = useState(null);
-    useEffect(() => {
-        const fetchData = async () => {
-            try {
-                setIsLoading(true);
-                const [games, training] = await Promise.all([
-                    getHistoryGamesResults(),
-                    getHistoryTrainingResults()
-                ]);
-                setGamesData(games);
-                setTrainingData(training);
-            } catch (error) {
-                setError(error.message);
-            } finally {
-                setIsLoading(false);
-            }
-        };
+  const [selectedSkill, setSelectedSkill] = useState('AUDITORY_PERCEPTION');
+  const [selectedTask, setSelectedTask] = useState('MEMORY_SPAN');
 
-        fetchData();
-    }, []);
 
-    if (isLoading) return <div>Loading...</div>;
-    if (error) return <div>Error: {error}</div>;
-    const calculateImprovement = (data, key, type = 'categories') => {
-        const latest = data[data.length - 1][type].find(item => item.key === key)?.value || 0;
-        const oldest = data[0][type].find(item => item.key === key)?.value || 0;
-        return oldest !== 0 ? ((latest - oldest) / oldest * 100).toFixed(1) : '0.0';
-    };
+  useEffect(() => {
+    dispatch(fetchTrainingData());
+  }, [dispatch]);
 
-    const getRemarks = (value, type) => {
-        const baseScore = 800;
-        const percentage = (value / baseScore) * 100;
-        
-        let range = Object.values(remarkRanges).find(r => value >= r.min && value <= r.max);
-        if (!range) {
-            range = remarkRanges.MODERATE; // Default to moderate if no range found
-        }
+  if (isLoading) return <div>Loading...</div>;
+  if (error) return <div>Error: {error}</div>;
+  if (!trainingData) return null;
 
-        const getDescription = (skill, score) => {
-            return `You've demonstrated ${range.text.toLowerCase()} performance in ${skill.replace(/_/g, ' ').toLowerCase()}`;
-        };
-        const getskillDescription = (skill) => {
-            const skillInfo = allSkills.find(s => s.key === skill);
-            return skillInfo?.desc;
-        }
-        return { 
-            text: range.text, 
-            color: range.color,
-            description: getDescription(type, value),
-            skillDescription:getskillDescription(type)
-        };
-    };
+  const calculateImprovement = (data, key, type = 'categories') => {
+    const latest = data[data.length - 1][type].find(item => item.key === key)?.value || 0;
+    const oldest = data[0][type].find(item => item.key === key)?.value || 0;
+    return oldest !== 0 ? ((latest - oldest) / oldest * 100).toFixed(1) : '0.0';
+  };
 
-    const lineChartOptions = {
-        responsive: true,
-        plugins: {
-            legend: { position: 'top' },
-            title: {
-                display: true,
-                text: 'Progress Timeline',
-                font: { size: 16 }
-            },
-            subtitle: {
-                display: true,
-                text: 'Track your cognitive improvement over time',
-                padding: { bottom: 10 }
-            }
-        }
-    };
-
-    const radarChartOptions = {
-        plugins: {
-            legend: { position: 'top' },
-            title: {
-                display: true,
-                text: 'Skills Distribution',
-                font: { size: 16 }
-            },
-            subtitle: {
-                display: true,
-                text: 'Current proficiency across different cognitive skills',
-                padding: { bottom: 10 }
-            }
-        }
-    };
-
-    const historicalData = trainingData || [];
+  const getRemarks = (value, type) => {
     const baseScore = 800;
+    const percentage = (value / baseScore) * 100;
+    
+    let range = Object.values(remarkRanges).find(r => value >= r.min && value <= r.max);
+    if (!range) {
+        range = remarkRanges.MODERATE; // Default to moderate if no range found
+    }
 
-    const categoryProgressData = {
-        labels: historicalData.map(data => data.date),
-        datasets: historicalData[0]?.categories.map((category, index) => ({
-            label: category.key,
-            data: historicalData.map(data => 
-                data.categories.find(cat => cat.key === category.key)?.value || 0
-            ),
-            borderColor: `hsl(${index * 45}, 70%, 50%)`,
-            tension: 0.3
-        })) || []
+    const getDescription = (skill, score) => {
+        return `You've demonstrated ${range.text.toLowerCase()} performance in ${skill.replace(/_/g, ' ').toLowerCase()}`;
     };
-
-    const skillsRadarData = {
-        labels: historicalData[0]?.skills.map(skill => skill.key) || [],
-        datasets: [{
-            label: 'Current Skills',
-            data: historicalData[0]?.skills.map(skill => skill.value) || [],
-            backgroundColor: 'rgba(75, 192, 192, 0.2)',
-            borderColor: 'rgba(75, 192, 192, 1)',
-            borderWidth: 1
-        }]
+    const getskillDescription = (skill) => {
+        const skillInfo = allSkills.find(s => s.key === skill);
+        return skillInfo?.desc;
+    }
+    return { 
+        text: range.text, 
+        color: range.color,
+        description: getDescription(type, value),
+        skillDescription:getskillDescription(type)
     };
+  };
 
-    const selectedSkillProgress = {
-        labels: historicalData.map(data => data.date),
-        datasets: [{
-            label: selectedSkill,
-            data: historicalData.map(data => 
-                data.skills.find(skill => skill.key === selectedSkill)?.value || 0
-            ),
-            borderColor: 'rgb(75, 192, 192)',
-            tension: 0.3
-        }]
-    };
-    return (
-        <Container maxWidth="xl" sx={{ py: 4, bgcolor: 'background.paper', borderRadius: 2, boxShadow: 1 }}>
-            <Typography className='text-dark text-pretty' variant="h4" gutterBottom>
-                Cognitive Training Results
-            </Typography>
+  const lineChartOptions = {
+    responsive: true,
+    plugins: {
+        legend: { position: 'top' },
+        title: {
+            display: true,
+            text: 'Progress Timeline',
+            font: { size: 16 }
+        },
+        subtitle: {
+            display: true,
+            text: 'Track your cognitive improvement over time',
+            padding: { bottom: 10 }
+        }
+    }
+  };
 
-            <Tabs 
-                value={selectedTab} 
-                onChange={(e, newValue) => setSelectedTab(newValue)} 
-                sx={{ 
-                    mb: 4, 
-                    '& .MuiTab-root': { 
-                        fontSize: '1rem', 
-                        fontWeight: 'medium' 
-                    } 
-                }}
-            >
-                <Tab label="Overview" />
-                <Tab label="Skills Analysis" />
-                <Tab label="Category Progress" />
-            </Tabs>
+  const radarChartOptions = {
+    plugins: {
+        legend: { position: 'top' },
+        title: {
+            display: true,
+            text: 'Skills Distribution',
+            font: { size: 16 }
+        },
+        subtitle: {
+            display: true,
+            text: 'Current proficiency across different cognitive skills',
+            padding: { bottom: 10 }
+        }
+    }
+  };
 
-            {selectedTab === 0 && (
+  const historicalData = trainingData || [];
+  const baseScore = 800;
+
+  const categoryProgressData = {
+    labels: historicalData.map(data => data.date),
+    datasets: historicalData[0]?.categories.map((category, index) => ({
+        label: category.key,
+        data: historicalData.map(data => 
+            data.categories.find(cat => cat.key === category.key)?.value || 0
+        ),
+        borderColor: `hsl(${index * 45}, 70%, 50%)`,
+        tension: 0.3
+    })) || []
+  };
+
+  const skillsRadarData = {
+    labels: historicalData[0]?.skills.map(skill => skill.key) || [],
+    datasets: [{
+        label: 'Current Skills',
+        data: historicalData[0]?.skills.map(skill => skill.value) || [],
+        backgroundColor: 'rgba(75, 192, 192, 0.2)',
+        borderColor: 'rgba(75, 192, 192, 1)',
+        borderWidth: 1
+    }]
+  };
+
+  const selectedSkillProgress = {
+    labels: historicalData.map(data => data.date),
+    datasets: [{
+        label: selectedSkill,
+        data: historicalData.map(data => 
+            data.skills.find(skill => skill.key === selectedSkill)?.value || 0
+        ),
+        borderColor: 'rgb(75, 192, 192)',
+        tension: 0.3
+    }]
+  };
+  return (
+    <Container maxWidth="xl" sx={{ py: 4, bgcolor: 'background.paper', borderRadius: 2, boxShadow: 1 }}>
+        <Typography className='text-dark text-pretty' variant="h4" gutterBottom>
+            Cognitive Training Results
+        </Typography>
+
+        <Tabs 
+            value={selectedTab} 
+            onChange={(e, newValue) => setSelectedTab(newValue)} 
+            sx={{ 
+                mb: 4, 
+                '& .MuiTab-root': { 
+                    fontSize: '1rem', 
+                    fontWeight: 'medium' 
+                } 
+            }}
+        >
+            <Tab label="Overview" />
+            <Tab label="Skills Analysis" />
+            <Tab label="Category Progress" />
+        </Tabs>
+
+        {selectedTab === 0 && (
     <Grid container spacing={4}>
         <Grid item xs={12}>
             <Paper sx={{ p: 3, mb: 4 }}>

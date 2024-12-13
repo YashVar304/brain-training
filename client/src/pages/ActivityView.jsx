@@ -1,11 +1,12 @@
 import { useNavigate, useSearchParams } from "react-router-dom"
-import { getHistoryGamesResults, getHistoryTrainingResults } from '../utils/getLatestUserScores';
 import axios from 'axios';
 import { CognifitSdk } from '@cognifit/launcher-js-sdk';
 import { CognifitSdkConfig } from '@cognifit/launcher-js-sdk/lib/lib/cognifit.sdk.config';
 import { useEffect, useState } from "react";
+import { useAppDispatch } from '../store/hooks';
+import { setAssessed } from '../store/slices/userSlice';
+import { fetchAssessmentScores, fetchTrainingData } from '../store/slices/trainingSlice';
   const url = `${import.meta.env.VITE_BASE_URL}/api/auth/authenticate`;
-    console.log(url);
 export const ActivityView = () => {
     const navigate = useNavigate();
     const [searchParams] = useSearchParams();
@@ -13,6 +14,7 @@ export const ActivityView = () => {
     const key = searchParams.get('key');
     console.log(type, key);
     const [token, setToken] = useState('');
+    const dispatch = useAppDispatch();
     async function getAccessToken() {
         try {
             const response = await axios.get(url);
@@ -36,7 +38,7 @@ export const ActivityView = () => {
                     sandbox: false,
                     appType: 'web',                 // 'web' or 'app'.
                     theme: 'light',                 // 'light' or 'dark'.
-                    showResults: false,
+                    showResults: true,
                     customCss: '',                  // Url to custom css file.
                     screensNotToShow: [],           // List of screens not to show after the session.
                     preferredMobileOrientation: '', // '' (empty), 'landscape' or 'portrait'. This applies only on mobile browsers or embedded webviews
@@ -52,16 +54,12 @@ export const ActivityView = () => {
                     type,
                     key
                 ).subscribe({
-                    next: (cognifitSdkResponse) => {
+                    next: async (cognifitSdkResponse) => {
                         if (cognifitSdkResponse.isSessionCompleted()) {
-                            cognifitSdkResponse.typeValue;
-                            cognifitSdkResponse.keyValue;
-                            getHistoryGamesResults();
-                            getHistoryTrainingResults();
-                            navigate('/activity/session/results')
+                            await handleSessionComplete();
                         }
                         if (cognifitSdkResponse.isSessionAborted()) {
-                            console.log('session aborted');
+                            
                             navigate('/cognitive-training');
       
                         }
@@ -70,14 +68,14 @@ export const ActivityView = () => {
                         }
                         if (cognifitSdkResponse.isEvent()) {
                             const eventPayloadValues = cognifitSdkResponse.eventPayload.getValues();
-                            console.log(eventPayloadValues);
+                           
                         }
                     },
                     complete: () => {
-		
+                    
                     },
                     error: (reason) => {
-		             
+                        console.error('Session error:', reason);
                     }
                 });
             }
@@ -89,6 +87,21 @@ export const ActivityView = () => {
     useEffect(() => {
             getAccessToken();
     }, [])
+
+    const handleSessionComplete = async () => {
+        try {
+            
+            await dispatch(setAssessed(true));
+            // Fetch both assessment scores and training data
+            await Promise.all([
+                dispatch(fetchAssessmentScores()),
+                dispatch(fetchTrainingData())
+            ]);
+            navigate('/activity/session/results');
+        } catch (error) {
+            console.error('Error updating assessment status:', error);
+        }
+    };
 
     initializeActivity();
     return (

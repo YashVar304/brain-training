@@ -39,31 +39,6 @@ app.get('/api/auth/authenticate',async(req,res)=>{
     return res.status(403);
   }
 })
-app.get('/api/games',async(req,res)=>{
-  const games = await fetchGame();
-  if(games){
-    return res.status(200).json({games:games});
-  } else {
-    return res.status(403);
-  }
-
-})
-app.get('/api/training',async(req,res)=>{
-  const training = await fetchTraining();
-  if(training){
-    return res.status(200).json({training:training});
-  } else {
-    return res.status(403);
-  }
-})
-app.get('/api/auth/all-scores',async(req,res)=>{
-  const allHistoricalScores = await getHistoricalSkills();
-  if(allHistoricalScores){
-    return res.status(200).json({allHistoricalScores:allHistoricalScores});
-  } else {
-    return res.status(403);
-  }
-})
 
 app.post('/daily-action', async (req, res) => {
   try {

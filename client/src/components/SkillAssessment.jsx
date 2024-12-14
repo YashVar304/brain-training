@@ -204,7 +204,6 @@ export default function SkillAssessment() {
             );
             setTrainingSuggested(suggested);
         };
-    
         onetToCognifit();
         suggestedTraining();
     }, []);

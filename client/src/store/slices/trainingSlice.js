@@ -3,8 +3,9 @@ import { getHistoryTrainingResults, getAssessmentScores } from '../../utils/getL
 
 export const fetchAssessmentScores = createAsyncThunk(
   'training/fetchAssessmentScores',
-  async () => {
-    const response = await getAssessmentScores();
+  async (param) => {
+      const response = await getAssessmentScores(param);
+    console.log(response);
     return response;
   }
 );
@@ -44,7 +45,7 @@ const trainingSlice = createSlice({
         state.isLoading = true;
         state.error = null;
       })
-      .addCase(fetchAssessmentScores.fulfilled, (state, action) => {
+        .addCase(fetchAssessmentScores.fulfilled, (state, action) => {
         state.isLoading = false;
         state.assessmentScores = action.payload;
       })

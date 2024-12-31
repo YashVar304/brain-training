@@ -1,11 +1,27 @@
 const express = require('express');
 const cors = require('cors')
+
+
+const connectDB = require("../server/profileIQdataCollection/Config/db");
+const userRoutes = require("../server/profileIQdataCollection/Routes/usrerRoutes");
 const {getAccessTokenFromCognifit} = require('./getAccessToken');
 const {getGamesScoresOnly, getAllScoresAndSkills, getAssessmentScoresAndUrl} = require('./getScores');
+require('dotenv').config();
+
+
+
+const port = process.env.PORT || 4400;
 const app = express();
 app.use(express.json());
-const port = process.env.PORT || 4400;
-require('dotenv').config();
+connectDB();
+app.use('/api', userRoutes);
+
+
+
+
+
+
+
 // Apply CORS middleware before other middleware and routes
 app.use(cors());
 app.get('/', (req, res) => {

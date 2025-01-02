@@ -1,10 +1,9 @@
 const mongoose = require("mongoose");
-
-const mongoURI = "mongodb://hackathonAdmin:Hack%40Th0n%232024@moved.edvantalabs.com:27592/hackathon?authSource=hackathon";
-
+require('dotenv').config();
+const mongoURI = process.env.MONGO_URI;
 const connectDB = async () => {
   try {
-    await mongoose.connect(mongoURI, { useNewUrlParser: true, useUnifiedTopology: true });
+    await mongoose.connect(mongoURI);
     console.log("Connected to MongoDB");
   } catch (err) {
     console.error("MongoDB connection error:", err);

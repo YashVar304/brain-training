@@ -14,7 +14,7 @@ const port = process.env.PORT || 4400;
 const app = express();
 app.use(cors());
 app.use(express.json());
-app.use("/api", userRoutes);
+app.use("/api/users", userRoutes);
 app.get("/", (req, res) => {
   res.status(200).json("Hello World");
   // registerUser();
@@ -48,7 +48,7 @@ app.get("/api/auth/authenticate", async (req, res) => {
 
 app.post("/daily-action", async (req, res) => {
   try {
-    const userId = req.body.userId; // Assuming user ID is sent in the request body
+    const userId = req.body.userId;
 
     if (!userId) {
       return res.status(400).json({ error: "User ID is required" });
@@ -69,26 +69,22 @@ app.get("/api/sync-users", async (req, res) => {
     const results = await getSearchResults(query);
     return res.status(200).json({ success: true, data: results });
   } catch (err) {
-    return res
-      .status(403)
-      .json({
-        success: false,
-        message: "An error occurred while searching for users",
-      });
+    return res.status(403).json({
+      success: false,
+      message: "An error occurred while searching for users",
+    });
   }
 });
 app.get("/api/search", async (req, res) => {
   try {
     const { query } = req.query;
     const results = await getSearchResults(query);
-    return res.status(200).json(...results);
+    return res.status(200).json(results);
   } catch (err) {
-    return res
-      .status(403)
-      .json({
-        success: false,
-        message: "An error occurred while searching for users",
-      });
+    return res.status(403).json({
+      success: false,
+      message: "An error occurred while searching for users",
+    });
   }
 });
 app.post("/api/auth/assessment-scores-and-url", async (req, res) => {

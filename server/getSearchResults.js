@@ -1,4 +1,5 @@
-const { CognifitUsers } = require('./Models/UserListModel');
+const CognifitUsers = require('./Models/UserListModel');
+const User = require("./Models/userModel");
 const axios = require('axios');
 require('dotenv').config();
  async function syncUsersFromCognifit() {
@@ -11,7 +12,7 @@ require('dotenv').config();
 
   const operations = users.map((user) => ({
      updateOne: {
-       filter: { cognifit_id: user.id },
+       filter: { user_email: user.user_email },
        update: {
          $set: {
            ...user,
@@ -45,7 +46,17 @@ require('dotenv').config();
       })
         .select("-user_token") 
       .limit(50);
-    return {success:true,data:filteredUsers}
+     const matchedUsers = await Promise.all(
+       filteredUsers.map(async (cognifitUser) => {
+         const dbUser = await User.findOne({ email: cognifitUser.user_email });
+         return {
+           ...cognifitUser.toObject(),
+           dbUser: dbUser ? dbUser.toObject() : null,
+           isRegistered: !!dbUser,
+         };
+       })
+     );
+    return {success:true,data:matchedUsers}
   } catch (error) {
     console.error('Error searching for users:', error);
     throw error;

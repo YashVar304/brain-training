@@ -118,7 +118,7 @@ const userSchema = new mongoose.Schema(
           trim: true,
         },
         relevantCoursework: {
-          type: [String], // Array of strings for relevant coursework
+          type: [String],
           default: [],
         },
       },
@@ -160,7 +160,146 @@ const userSchema = new mongoose.Schema(
           trim: true,
         },
         achievements: {
-          type: [String], // Array of strings for achievements
+          type: [String],
+          default: [],
+        },
+      },
+    ],
+    certifications: [
+      {
+        id: {
+          type: Number,
+          required: true,
+        },
+        certificationName: {
+          type: String,
+          trim: true,
+        },
+        issuingOrganization: {
+          type: String,
+          trim: true,
+        },
+        issueDate: {
+          type: Date,
+        },
+        expiryDate: {
+          type: Date,
+        },
+        noExpirationDate: {
+          type: Boolean,
+          default: false,
+        },
+        credentialID: {
+          type: String,
+          trim: true,
+        },
+        credentialURL: {
+          type: String,
+          trim: true,
+          validate: {
+            validator: function (v) {
+              return /^https?:\/\/.+$/.test(v);
+            },
+            message: (props) => `${props.value} is not a valid URL!`,
+          },
+        },
+        credDescription: {
+          type: String,
+          trim: true,
+        },
+      },
+    ],
+    skills: {
+      core: [
+        {
+          id: {
+            type: Number,
+            required: true,
+          },
+          skill: {
+            type: String,
+            trim: true,
+          },
+          proficiency: {
+            type: String, // Optional: use 1-5 or 1-10 scale
+          },
+        },
+      ],
+      tools: [
+        {
+          id: {
+            type: Number,
+            required: true,
+          },
+          skill: {
+            type: String,
+            trim: true,
+          },
+          proficiency: {
+            type: String,
+          },
+        },
+      ],
+      soft: [
+        {
+          id: {
+            type: Number,
+            required: true,
+          },
+          skill: {
+            type: String,
+            trim: true,
+          },
+          proficiency: {
+            type: String,
+          },
+        },
+      ],
+    },
+    projects: [
+      {
+        id: {
+          type: Number,
+          required: true,
+        },
+        projectName: {
+          type: String,
+          trim: true,
+        },
+        projectRole: {
+          type: String,
+          trim: true,
+        },
+        startDate: {
+          type: Date,
+        },
+        endDate: {
+          type: Date,
+        },
+        ongoingProject: {
+          type: Boolean,
+          default: false,
+        },
+        projectURL: {
+          type: String,
+          trim: true,
+          validate: {
+            validator: function (v) {
+              return /^https?:\/\/.+$/.test(v);
+            },
+            message: (props) => `${props.value} is not a valid URL!`,
+          },
+        },
+        projectDescription: {
+          type: String,
+          trim: true,
+        },
+        techUsedInput: {
+          type: String,
+          trim: true,
+        },
+        techUsed: {
+          type: [String],
           default: [],
         },
       },

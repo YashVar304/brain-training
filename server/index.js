@@ -2,6 +2,7 @@ const express = require("express");
 const cors = require("cors");
 const connectDB = require("./Config/db");
 const userRoutes = require("./Routes/userRoutes");
+const userjobs = require("./Routes/jobsRoutes");
 const { getAccessTokenFromCognifit } = require("./getAccessToken");
 const { getSearchResults } = require("./getSearchResults");
 const {

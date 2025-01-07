@@ -29,9 +29,10 @@ app.get("/api/auth/scores-games", async (req, res) => {
     return res.status(401).json("Some error occurred while fetching results");
   }
 });
-app.get("/api/auth/all-scores", async (req, res) => {
+app.post("/api/auth/all-scores", async (req, res) => {
+  const { userId } = req.body;
   try {
-    const allHistoricalScores = await getAllScoresAndSkills();
+    const allHistoricalScores = await getAllScoresAndSkills(userId);
     return res.status(200).json({ allHistoricalScores });
   } catch (err) {
     return res.status(401).json("Some error occurred while fetching results");
@@ -88,9 +89,9 @@ app.get("/api/search", async (req, res) => {
   }
 });
 app.post("/api/auth/assessment-scores-and-url", async (req, res) => {
-  const { session_id } = req.body;
+  const { session_id, userId } = req.body;
   try {
-    const response = await getAssessmentScoresAndUrl(session_id);
+    const response = await getAssessmentScoresAndUrl(session_id, userId);
     return res.json(response);
   } catch (err) {
     return res.status(403);

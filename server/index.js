@@ -2,6 +2,7 @@ const express = require("express");
 const cors = require("cors");
 const connectDB = require("./Config/db");
 const userRoutes = require("./Routes/userRoutes");
+const generateCareerFramework = require("./Controllers/SkillFrameworkController");
 const { getAccessTokenFromCognifit } = require("./getAccessToken");
 const { getSearchResults } = require("./getSearchResults");
 const {
@@ -97,6 +98,8 @@ app.post("/api/auth/assessment-scores-and-url", async (req, res) => {
     return res.status(403);
   }
 });
+
+app.post("/api/auth/role-framework", generateCareerFramework);
 app.listen(port, () => {
   console.log(`Server is running on port ${port}`);
   connectDB();

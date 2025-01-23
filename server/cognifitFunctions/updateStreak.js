@@ -1,4 +1,4 @@
-const Streak = require('./Models/streakModel');
+const Streak = require('../Models/streakModel');
 
 const updateStreak = async (userId) => {
     const today = new Date();

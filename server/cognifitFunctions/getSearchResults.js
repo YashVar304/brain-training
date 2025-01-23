@@ -52,7 +52,8 @@ require('dotenv').config();
          return {
            ...cognifitUser.toObject(),
            dbUser: dbUser ? dbUser.toObject() : null,
-           isRegistered: !!dbUser,
+           isUserRegistered: !!dbUser,
+           isFriend:isFriend
          };
        })
      );

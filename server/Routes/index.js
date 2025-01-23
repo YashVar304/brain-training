@@ -6,6 +6,6 @@ const api = express.Router();
 
 api.use('/cognifit', checkCognifitMiddleware, cognifitRouter)
 
-api.use("/role-framework",generateCareerFramework)
+api.post("/role-framework",generateCareerFramework)
 
 module.exports = api;

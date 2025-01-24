@@ -4,7 +4,7 @@ const generateCareerFramework = require('../Controllers/SkillFrameworkController
 const checkCognifitMiddleware = require('../middleware/checkCognifitMiddleware');
 const api = express.Router();
 
-api.use('/cognifit', checkCognifitMiddleware, cognifitRouter)
+api.use('/auth', checkCognifitMiddleware, cognifitRouter)
 
 api.post("/role-framework",generateCareerFramework)
 

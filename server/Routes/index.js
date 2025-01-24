@@ -5,7 +5,7 @@ const checkCognifitMiddleware = require('../middleware/checkCognifitMiddleware')
 const resumeRoutes = require("../Routes/resume.routes.js")
 const api = express.Router();
 
-api.use('/cognifit', checkCognifitMiddleware, cognifitRouter)
+api.use('/auth', checkCognifitMiddleware, cognifitRouter)
 
 api.post("/role-framework",generateCareerFramework)
 

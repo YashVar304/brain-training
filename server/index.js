@@ -3,8 +3,6 @@ const cors = require("cors");
 const connectDB = require("./Config/db");
 const checkAuthMiddleware = require("./middleware/checkAuthMiddelware");
 const api = require("./Routes");
-const generateCareerFramework = require("./Controllers/SkillFrameworkController");
-const resumeRoutes = require("./Routes/resume.routes.js")
 require("dotenv").config();
 
 const port = process.env.PORT || 4400;
@@ -18,7 +16,7 @@ app.get("/", (req, res) => {
   // registerUser();
 });
 app.use("/api",checkAuthMiddleware,api)
-app.use('/api/skills/resume',checkAuthMiddleware, resumeRoutes);
+
 app.listen(port, () => {
   console.log(`Server is running on port ${port}`);
   connectDB();

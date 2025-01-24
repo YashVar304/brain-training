@@ -2,7 +2,7 @@ const express = require("express");
 const cors = require("cors");
 const connectDB = require("./Config/db");
 const checkAuthMiddleware = require("./middleware/checkAuthMiddelware");
-const api = require("./Routes");
+const api = require("./routes");
 require("dotenv").config();
 const port = process.env.PORT || 4400;
 const app = express();

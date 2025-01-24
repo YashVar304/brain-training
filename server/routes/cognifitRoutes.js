@@ -1,6 +1,6 @@
 const express = require('express');
 const cognifitRouter=express.Router();
-const {scoreGames,userAllScore,authenticate,dailyAction,syncUsers,searchUser,assessmentScoreUrl}=require('../controllersFolder/cognifitController')
+const {scoreGames,userAllScore,authenticate,dailyAction,syncUsers,searchUser,assessmentScoreUrl}=require('../controllers/cognifitController')
 cognifitRouter.get('/scores-games',scoreGames);
 cognifitRouter.post('/all-scores',userAllScore);
 cognifitRouter.get('/authenticate',authenticate);

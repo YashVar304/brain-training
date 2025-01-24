@@ -1,7 +1,7 @@
 const express = require('express');
 const cognifitRouter = require('./cognifitRoutes.js');
-const generateCareerFramework = require('../controllersFolder/SkillFrameworkController.js');
-const checkCognifitMiddleware = require('../middlewareFolder/checkCognifitMiddleware.js');
+const generateCareerFramework = require('../controllers/SkillFrameworkController.js');
+const checkCognifitMiddleware = require('../middleware/checkCognifitMiddleware.js');
 const resumeRoutes = require("./resume.routes.js")
 const api = express.Router();
 

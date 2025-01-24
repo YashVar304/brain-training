@@ -99,7 +99,7 @@ const getResumeById = async (req,res)=>{
 }
 
 const getAllResumes = async (req, res) => {
-    const { userId } = req.query;
+    const userId  = req.user.id;
     try {
         if (!mongoose.isValidObjectId(userId)) {
             return res.status(400).json({ message: "Invalid user ID!", success: false });
@@ -118,7 +118,6 @@ const getAllResumes = async (req, res) => {
 
 const updateResumeById = async (req,res)=>{
     const {resumeId} =  req.params;
-    console.log(resumeId)
     const payload = req.body;
     try {
         const resume  = await ResumeModel.findByIdAndUpdate(resumeId, payload, { new: true })
@@ -142,7 +141,7 @@ const createResume = async (req,res)=>{
     }
 
     try {
-        const resume  = await ResumeModel.create(payload)
+        const resume  = await ResumeModel.create({...payload, actor: req.user.id})
         if(!resume) {
             return res.status(500).json({message:"Error saving resume!", success:false})
         }

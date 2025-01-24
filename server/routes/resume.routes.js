@@ -1,6 +1,7 @@
 const express = require('express');
 const resumeRouter = express.Router();
 const { getResumeById, updateResumeById, createResume, deleteResumeById, getAllResumes } = require('../controllers/resume.controller.js');
+// update resume controller path
 
 // Route to get a resume by ID
 resumeRouter.get('/:resumeId', getResumeById);

@@ -1,5 +1,5 @@
 const OpenAI = require("openai");
-const JobRoleFramework = require("../Models/jobRoleFramework");
+const JobRoleFramework = require("../modelsFolder/jobRoleFramework");
 const openai = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY,
 });

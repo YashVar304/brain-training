@@ -1,4 +1,4 @@
-const ResumeModel = require("../Models/resumeSchema.model.js");
+const ResumeModel = require("../modelsFolder/resumeSchema.model.js");
 const mongoose = require("mongoose")
 const { z } = require("zod");
 

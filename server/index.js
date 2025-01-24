@@ -15,7 +15,7 @@ app.get("/", (req, res) => {
   // registerUser();
 });
 app.use("/api",checkAuthMiddleware,api)
-app.use('/api/skills/resume',checkAuthMiddleware, resumeRoutes);
+
 app.listen(port, () => {
   console.log(`Server is running on port ${port}`);
   connectDB();

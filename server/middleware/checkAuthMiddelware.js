@@ -11,7 +11,7 @@ const axios = require('axios')
       return res.status(401).json({ message: 'No authentication token provided' });
     }
     // Verify the token with the URL
-    const response = await axios.get('https://tj-server.moved.edvantalabs.com/auth/me', {
+    const response = await axios.get(`${process.env.TJ_SERVER_URI}/auth/me`, {
       headers: {
         'Authorization': `Bearer ${token}`,
       },

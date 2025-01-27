@@ -7,7 +7,8 @@ const openai = new OpenAI({
 const generateCareerFramework = async (req, res) => {
   // Validate required fields
   try {
-    const { userId, careerPathId, jobRole } = req.body;
+    const { careerPathId, jobRole } = req.body;
+    const  userId  = req.user._id;
     if (!userId || !jobRole || !careerPathId) {
       return res.status(400).json({
         error: "Missing required fields: userId, jobRole, or careerPathId",

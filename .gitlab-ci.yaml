@@ -1,0 +1,28 @@
+image: node:16
+
+stages:
+  - deploy
+
+before_script:
+  - apt-get update -qy
+  - apt-get install -y openssh-client rsync
+
+deploy:
+  stage: deploy
+  only:
+    - master
+  script:
+    - which ssh-agent || (apt-get install -y openssh-client)
+    - eval $(ssh-agent -s)
+    - echo "$ID_RSA" | tr -d '\r' | ssh-add - > /dev/null
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - touch ~/.ssh/known_hosts
+    - ssh-keyscan -p 768 -H $SERVER_IP >> ~/.ssh/known_hosts  # Specify the custom port here
+    - chmod 644 ~/.ssh/known_hosts
+    - rsync -r -e "ssh -p 768" . $SERVER_USER@$SERVER_IP:/home/apped/profileiq-server
+    - ssh -p 768 $SERVER_USER@$SERVER_IP "cd /home/apped/profileiq-server && sudo npm install  && pm2 restart braintraining"
+    
+after_script:
+  - echo worked!
+

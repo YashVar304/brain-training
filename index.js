@@ -1,6 +1,6 @@
 const express = require("express");
 const cors = require("cors");
-const connectDB = require("./Config/db");
+const connectDB = require("./config/db");
 const checkAuthMiddleware = require("./middleware/checkAuthMiddelware");
 const api = require("./routes");
 require("dotenv").config();

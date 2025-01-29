@@ -20,8 +20,8 @@ deploy:
     - touch ~/.ssh/known_hosts
     - ssh-keyscan -p 768 -H $SERVER_IP >> ~/.ssh/known_hosts  # Specify the custom port here
     - chmod 644 ~/.ssh/known_hosts
-    - rsync -r -e "ssh -p 768" . $SERVER_USER@$SERVER_IP:/home/apped/brain-training
-    - ssh -p 768 $SERVER_USER@$SERVER_IP "cd /home/apped/brain-training && sudo npm install  && pm2 restart braintraining"
+    - rsync -r -e "ssh -p 768" . $SERVER_USER@$SERVER_IP:/home/apped/profileiq-server
+    - ssh -p 768 $SERVER_USER@$SERVER_IP "cd /home/apped/profileiq-server && sudo npm install  && pm2 restart braintraining"
     
 after_script:
   - echo worked!

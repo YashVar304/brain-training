@@ -24,6 +24,7 @@ const axios = require('axios')
       return res.status(401).json({ message: 'Invalid authentication token' });
     }
   } catch (error) {
+    console.log("authmiddleware");
     return res.status(500).json({ message: 'Server error', error: error.message });
   }
 };

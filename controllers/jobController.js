@@ -38,8 +38,8 @@ async function getIdealJobs(req, res, next) {
 async function checkSavedAndIdealJobs(req, res, next) {
     try {
         const userId = req.user._id;
-        console.log(userId);
         const jobId = req.params.job_id;
+        console.log(req.params.job_id)
         const idealJobs = await IdealJob.find({ actor: userId });
         const savedJobs = await SavedJobs.find({ actor: userId });
         let idealJob = false;
@@ -92,7 +92,8 @@ async function countIdealJobs(req, res, next) {
 
 const saveJobs = async (req, res) => {
     try {
-        const { actor, job } = req.body;
+        const actor = req.user._id
+        const job = req.body;
         const savedJob = await SavedJobs.findOne({
             actor
         });
@@ -103,7 +104,7 @@ const saveJobs = async (req, res) => {
                 message: 'Job saved successfully'
             });
         } else {
-            const newSavedJob = new savedJobs({
+            const newSavedJob = new SavedJobs({
                 actor,
                 jobs: [job]
             });
@@ -123,7 +124,7 @@ const saveJobs = async (req, res) => {
 
 const getSavedJobs = async (req, res) => {
     try {
-        const { actor } = req.body;
+        const actor = req.user._id;
         const jobs = await SavedJobs.find({
             actor
         });

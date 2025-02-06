@@ -1,6 +1,7 @@
 const IdealJob = require('../models/idealJobsModel')
+const SavedJobs = require('../models/savedJobsModel')
 
-async function saveJobs(req, res, next) {
+async function saveIdealJobs(req, res, next) {
     try {
         const userId = req.user._id;
         const { jobToSave } = req.body;
@@ -24,7 +25,7 @@ async function saveJobs(req, res, next) {
     }
 }
 
-async function getJobs(req, res, next) {
+async function getIdealJobs(req, res, next) {
     try {
         const userId = req.user._id;
         const jobs = await IdealJob.find({ actor: userId });
@@ -34,28 +35,36 @@ async function getJobs(req, res, next) {
     }
 }
 
-async function checkSavedJobs(req, res, next) {
+async function checkSavedAndIdealJobs(req, res, next) {
     try {
         const userId = req.user._id;
         console.log(userId);
         const jobId = req.params.job_id;
-        const jobs = await IdealJob.find({ actor: userId });
-        // Add your logic here to check saved jobs
-        if(jobs.length === 0) {
-            return res.status(200).json({ message: 'No saved jobs' });
+        const idealJobs = await IdealJob.find({ actor: userId });
+        const savedJobs = await SavedJobs.find({ actor: userId });
+        let idealJob = false;
+        let savedJob = false;
+        if(idealJobs.length > 0) {
+            idealJobs[0].jobs.forEach(job => {
+                if(job.job_id === jobId) {
+                    idealJob = true;
+                }
+            });
         }
-        const job = jobs[0].jobs.find( job => job.job_id === jobId );
-        if(!job) {
-            return res.status(200).json({ isSaved: false });
+        if(savedJobs.length > 0) {
+            savedJobs[0].jobs.forEach(job => {
+                if(job.job_id === jobId) {
+                    savedJob = true;
+                }
+            });
         }
-
-        return res.status(200).json( { isSaved: true });
+        return res.status(200).json({ idealJob, savedJob });
     } catch (err) {
         return res.status(500).json({ message: 'Error checking saved jobs', error: err.message });
     }
 }
 
-async function deleteJob(req, res, next) {
+async function deleteIdealJob(req, res, next) {
     try {
         const userId = req.user._id;
         const jobId = req.params.job_id;
@@ -66,7 +75,7 @@ async function deleteJob(req, res, next) {
     }
 }
 
-async function countJobs(req, res, next) {
+async function countIdealJobs(req, res, next) {
     try {
         const userId = req.user._id;
         console.log(userId);
@@ -81,10 +90,88 @@ async function countJobs(req, res, next) {
     }
 }
 
+const saveJobs = async (req, res) => {
+    try {
+        const { actor, job } = req.body;
+        const savedJob = await SavedJobs.findOne({
+            actor
+        });
+        if (savedJob) {
+            savedJob.jobs.push(job);
+            await savedJob.save();
+            return res.status(200).json({
+                message: 'Job saved successfully'
+            });
+        } else {
+            const newSavedJob = new savedJobs({
+                actor,
+                jobs: [job]
+            });
+            await newSavedJob.save();
+            return res.status(200).json({
+                message: 'Job saved successfully'
+            });
+        }
+    }
+    catch (err) {
+        return res.status(500).json({
+            message: 'Error saving job',
+            error: err.message
+        });
+    }
+};
+
+const getSavedJobs = async (req, res) => {
+    try {
+        const { actor } = req.body;
+        const jobs = await SavedJobs.find({
+            actor
+        });
+        return res.status(200).json(jobs);
+    }
+    catch (err) {
+        return res.status(500).json({
+            message: 'Error getting jobs',
+            error: err.message
+        });
+    }
+};
+
+
+
+const deleteSavedJob = async (req, res) => {
+    try {
+        const { actor, job_id } = req.body;
+        await SavedJobs.updateOne({
+            actor
+        }, {
+            $pull: {
+                jobs: {
+                    job_id
+                }
+            }
+        });
+        return res.status(200).json({
+            message: 'Job deleted successfully'
+        });
+    }
+    catch (err) {
+        return res.status(500).json({
+            message: 'Error deleting job',
+            error: err.message
+        });
+    }
+};
+
+
+
 module.exports = {
+    saveIdealJobs,
+    getIdealJobs,
+    checkSavedAndIdealJobs,
+    deleteIdealJob,
+    countIdealJobs,
     saveJobs,
-    getJobs,
-    checkSavedJobs,
-    deleteJob,
-    countJobs
+    getSavedJobs,
+    deleteSavedJob
 };

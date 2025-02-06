@@ -1,12 +1,17 @@
 const express = require('express');
 const jobRouter = express.Router();
 
-const { saveJobs, getJobs, checkSavedJobs, deleteJob ,countJobs} = require('../controllers/jobController');
-
+const { saveJobs, getSavedJobs, checkSavedAndIdealJobs, deleteSavedJob,countIdealJobs ,saveIdealJobs,getIdealJobs,deleteIdealJob, } = require('../controllers/jobController');
 jobRouter.post('/save-job', saveJobs);
-jobRouter.get('/get-jobs', getJobs);
-jobRouter.get('/check-jobs/:job_id', checkSavedJobs);
-jobRouter.delete('/delete-job/:job_id', deleteJob);
-jobRouter.get('/count', countJobs);
+jobRouter.get('/get-saved-jobs', getSavedJobs);
+jobRouter.get('/check-saved-and-ideal-jobs/:job_id', checkSavedAndIdealJobs);
+jobRouter.delete('/delete-saved-job/:job_id', deleteSavedJob);
+jobRouter.get('/count', countIdealJobs);
+jobRouter.post('/save-ideal-job', saveIdealJobs);
+jobRouter.get('/get-ideal-jobs', getIdealJobs);
+jobRouter.delete('/delete-ideal-job/:job_id', deleteIdealJob);
+
+
+
 
 module.exports = jobRouter;

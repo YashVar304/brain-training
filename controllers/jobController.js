@@ -3,8 +3,8 @@ const IdealJob = require('../models/idealJobsModel')
 async function saveJobs(req, res, next) {
     try {
         const userId = req.user._id;
-        const { jobToSave } = req.body;
-        console.log(jobToSave);
+        const jobToSave = req.body;
+        console.log("JobToSave",jobToSave, req.body);
 
         let job = await IdealJob.findOne({ actor: userId });
         if (job) {

@@ -16,6 +16,6 @@ app.get("/", (req, res) => {
 app.use("/api",checkAuthMiddleware,api)
 
 app.listen(port, () => {
-  console.log(` Server is running automatically on port ${port} ✨`);
+  console.log(`Server is running automatically on port ${port} ✨`);
   connectDB();
 });

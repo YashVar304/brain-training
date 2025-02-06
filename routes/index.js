@@ -12,7 +12,6 @@ api.post("/auth/role-framework", generateCareerFramework);
 
 api.use("/skills/resume", resumeRoutes);
 
-
 api.use('/jobs', jobRouter)
 
 module.exports = api;
